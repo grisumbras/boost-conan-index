@@ -3647,6 +3647,66 @@ sources:
       kind: library
       name: boost_math_tr1l
     url: https://github.com/boostorg/math.git
+  1.92.0-a.d+26.11.27.15.06:
+    commit: 8220e91635f89bd9c9552489207c36d2b5fa7afd
+    cxxstd: '14'
+    dependencies:
+    - header: true
+      public: true
+      ref: boost-assert/1.92.0-a.d+26.11.01.12.36
+    - header: true
+      public: true
+      ref: boost-concept_check/1.92.0-a.d+26.01.22.22.44
+    - header: true
+      public: true
+      ref: boost-config/1.92.0-a.d+26.10.25.13.52
+    - header: true
+      public: true
+      ref: boost-core/1.92.0-a.d+26.11.25.02.15
+    - header: true
+      public: true
+      ref: boost-integer/1.92.0-a.d+26.11.06.16.16
+    - header: true
+      public: true
+      ref: boost-lexical_cast/1.92.0-a.d+26.09.18.10.30
+    - header: true
+      public: true
+      ref: boost-predef/1.92.0-a.d+26.10.27.08.43
+    - header: false
+      public: true
+      ref: boost-random/1.92.0-a.d+26.11.09.08.58
+    - header: true
+      public: true
+      ref: boost-throw_exception/1.92.0-a.d+26.01.24.21.38
+    targets:
+    - dependencies: []
+      kind: header-library
+      name: boost_math
+    - dependencies:
+      - boost_math
+      kind: library
+      name: boost_math_c99
+    - dependencies:
+      - boost_math
+      kind: library
+      name: boost_math_c99f
+    - dependencies:
+      - boost_math
+      kind: library
+      name: boost_math_c99l
+    - dependencies:
+      - boost_math
+      kind: library
+      name: boost_math_tr1
+    - dependencies:
+      - boost_math
+      kind: library
+      name: boost_math_tr1f
+    - dependencies:
+      - boost_math
+      kind: library
+      name: boost_math_tr1l
+    url: https://github.com/boostorg/math.git
   1.92.0-a.m+26.04.23.16.52:
     commit: c114cf4a6ae958ce87ed6db4d55c1db4ec0a9c74
     cxxstd: '14'
@@ -3949,6 +4009,66 @@ sources:
     url: https://github.com/boostorg/math.git
   1.92.0-a.m+26.11.22.14.58:
     commit: 9a7fad2a3d54e7ebf5a3d88a4440553c4d83a8af
+    cxxstd: '14'
+    dependencies:
+    - header: true
+      public: true
+      ref: boost-assert/1.92.0-a.m+26.11.01.12.36
+    - header: true
+      public: true
+      ref: boost-concept_check/1.92.0-a.m+26.01.22.22.44
+    - header: true
+      public: true
+      ref: boost-config/1.92.0-a.m+26.10.25.13.52
+    - header: true
+      public: true
+      ref: boost-core/1.92.0-a.m+26.11.25.02.15
+    - header: true
+      public: true
+      ref: boost-integer/1.92.0-a.m+26.11.06.16.16
+    - header: true
+      public: true
+      ref: boost-lexical_cast/1.92.0-a.m+26.09.18.10.30
+    - header: true
+      public: true
+      ref: boost-predef/1.92.0-a.m+26.10.27.08.43
+    - header: false
+      public: true
+      ref: boost-random/1.92.0-a.m+26.10.29.07.55
+    - header: true
+      public: true
+      ref: boost-throw_exception/1.92.0-a.m+26.01.24.21.38
+    targets:
+    - dependencies: []
+      kind: header-library
+      name: boost_math
+    - dependencies:
+      - boost_math
+      kind: library
+      name: boost_math_c99
+    - dependencies:
+      - boost_math
+      kind: library
+      name: boost_math_c99f
+    - dependencies:
+      - boost_math
+      kind: library
+      name: boost_math_c99l
+    - dependencies:
+      - boost_math
+      kind: library
+      name: boost_math_tr1
+    - dependencies:
+      - boost_math
+      kind: library
+      name: boost_math_tr1f
+    - dependencies:
+      - boost_math
+      kind: library
+      name: boost_math_tr1l
+    url: https://github.com/boostorg/math.git
+  1.92.0-a.m+26.11.27.14.45:
+    commit: 8fb5c4885d28e4afc266192dd9b502fffb3e3441
     cxxstd: '14'
     dependencies:
     - header: true

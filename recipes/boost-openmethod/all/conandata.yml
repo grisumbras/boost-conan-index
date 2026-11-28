@@ -1874,6 +1874,42 @@ sources:
       kind: header-library
       name: boost_openmethod
     url: https://github.com/boostorg/openmethod.git
+  1.92.0-a.m+26.11.27.10.56:
+    commit: 3ff3cf674ba35f0a2a6dce85fff080b74a970bf4
+    cxxstd: '17'
+    dependencies:
+    - header: true
+      public: true
+      ref: boost-any/1.92.0-a.m+26.10.15.08.35
+    - header: true
+      public: true
+      ref: boost-assert/1.92.0-a.m+26.11.01.12.36
+    - header: true
+      public: true
+      ref: boost-config/1.92.0-a.m+26.10.25.13.52
+    - header: true
+      public: true
+      ref: boost-core/1.92.0-a.m+26.11.25.02.15
+    - header: true
+      public: true
+      ref: boost-dynamic_bitset/1.92.0-a.m+26.10.14.12.40
+    - header: true
+      public: true
+      ref: boost-mp11/1.92.0-a.m+26.08.15.00.22
+    - header: true
+      public: true
+      ref: boost-preprocessor/1.92.0-a.m+25.06.09.02.52
+    - header: true
+      public: true
+      ref: boost-smart_ptr/1.92.0-a.m+26.01.23.02.21
+    - header: false
+      public: true
+      ref: boost-type_erasure/1.92.0-a.m+25.05.04.19.28
+    targets:
+    - dependencies: []
+      kind: header-library
+      name: boost_openmethod
+    url: https://github.com/boostorg/openmethod.git
   1.92.0-b.1:
     commit: 79b6f7ff73876267f094aced56e681495fa42e73
     cxxstd: '17'

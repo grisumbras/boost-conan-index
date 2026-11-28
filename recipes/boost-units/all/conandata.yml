@@ -654,7 +654,7 @@ sources:
       ref: boost-lambda/1.92.0-a.d+26.05.13.21.03
     - header: false
       public: true
-      ref: boost-math/1.92.0-a.d+26.11.25.07.58
+      ref: boost-math/1.92.0-a.d+26.11.27.15.06
     - header: true
       public: true
       ref: boost-mpl/1.92.0-a.d+26.06.29.19.16
@@ -696,7 +696,7 @@ sources:
       ref: boost-lambda/1.92.0-a.m+26.05.13.21.03
     - header: false
       public: true
-      ref: boost-math/1.92.0-a.m+26.11.22.14.58
+      ref: boost-math/1.92.0-a.m+26.11.27.14.45
     - header: true
       public: true
       ref: boost-mpl/1.92.0-a.m+26.06.29.19.16
