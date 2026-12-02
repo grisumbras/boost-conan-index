@@ -4290,7 +4290,7 @@ sources:
       ref: boost-bind/1.92.0-a.d+26.01.03.18.00
     - header: true
       public: true
-      ref: boost-circular_buffer/1.92.0-a.d+26.12.01.06.34
+      ref: boost-circular_buffer/1.92.0-a.d+26.12.02.08.36
     - header: true
       public: true
       ref: boost-config/1.92.0-a.d+26.10.25.13.52
@@ -4305,7 +4305,7 @@ sources:
       ref: boost-fusion/1.92.0-a.d+26.05.14.03.47
     - header: false
       public: true
-      ref: boost-json/1.92.0-a.d+26.11.26.22.45
+      ref: boost-json/1.92.0-a.d+26.11.29.20.25
     - header: true
       public: true
       ref: boost-mp11/1.92.0-a.d+26.08.15.00.22
@@ -4500,7 +4500,7 @@ sources:
       ref: boost-fusion/1.92.0-a.m+26.05.14.03.47
     - header: false
       public: true
-      ref: boost-json/1.92.0-a.m+26.11.03.19.51
+      ref: boost-json/1.92.0-a.m+26.11.29.20.25
     - header: true
       public: true
       ref: boost-mp11/1.92.0-a.m+26.08.15.00.22

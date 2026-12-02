@@ -1092,7 +1092,7 @@ sources:
       ref: boost-preprocessor/1.92.0-a.d+25.06.09.02.52
     - header: false
       public: true
-      ref: boost-random/1.92.0-a.d+26.11.09.08.58
+      ref: boost-random/1.92.0-a.d+26.12.01.08.57
     - header: true
       public: true
       ref: boost-range/1.92.0-a.d+26.02.19.10.17
