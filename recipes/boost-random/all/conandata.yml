@@ -975,7 +975,7 @@ sources:
       ref: boost-core/1.92.0-a.d+26.11.25.02.15
     - header: true
       public: true
-      ref: boost-dynamic_bitset/1.92.0-a.d+26.10.14.12.40
+      ref: boost-dynamic_bitset/1.92.0-a.d+26.12.02.17.43
     - header: true
       public: true
       ref: boost-integer/1.92.0-a.d+26.11.06.16.16

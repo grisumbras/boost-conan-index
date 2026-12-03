@@ -1338,7 +1338,7 @@ sources:
     dependencies:
     - header: true
       public: true
-      ref: boost-asio/1.92.0-a.d+26.12.01.23.00
+      ref: boost-asio/1.92.0-a.d+26.12.02.22.16
     - header: true
       public: true
       ref: boost-assert/1.92.0-a.d+26.11.01.12.36
@@ -1506,7 +1506,7 @@ sources:
     dependencies:
     - header: true
       public: true
-      ref: boost-asio/1.92.0-a.m+26.11.05.21.57
+      ref: boost-asio/1.92.0-a.m+26.12.02.22.51
     - header: true
       public: true
       ref: boost-assert/1.92.0-a.m+26.11.01.12.36
