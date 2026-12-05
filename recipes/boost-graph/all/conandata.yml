@@ -3870,7 +3870,7 @@ sources:
       ref: boost-detail/1.92.0-a.d+26.10.03.00.15
     - header: true
       public: true
-      ref: boost-int128/1.92.0-a.d+26.11.24.16.49
+      ref: boost-int128/1.92.0-a.d+26.12.05.14.47
     - header: true
       public: true
       ref: boost-integer/1.92.0-a.d+26.11.06.16.16
@@ -3903,7 +3903,7 @@ sources:
       ref: boost-property_map/1.92.0-a.d+26.09.25.09.16
     - header: false
       public: true
-      ref: boost-random/1.92.0-a.d+26.12.01.08.57
+      ref: boost-random/1.92.0-a.d+26.12.03.14.46
     - header: true
       public: true
       ref: boost-range/1.92.0-a.d+26.02.19.10.17

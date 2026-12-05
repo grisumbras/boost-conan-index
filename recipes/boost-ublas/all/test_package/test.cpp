@@ -1,4 +1,4 @@
-#include <boost/numeric/ublas/matrix_vector.hpp>
+#include <boost/numeric/ublas/storage.hpp>
 
 int main()
 {

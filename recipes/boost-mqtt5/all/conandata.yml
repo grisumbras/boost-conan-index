@@ -1347,7 +1347,7 @@ sources:
       ref: boost-beast/1.92.0-a.d+26.11.15.10.11
     - header: true
       public: true
-      ref: boost-container/1.92.0-a.d+26.11.29.22.56
+      ref: boost-container/1.92.0-a.d+26.12.04.11.04
     - header: true
       public: true
       ref: boost-core/1.92.0-a.d+26.11.25.02.15
@@ -1356,7 +1356,7 @@ sources:
       ref: boost-endian/1.92.0-a.d+26.01.23.05.36
     - header: false
       public: true
-      ref: boost-random/1.92.0-a.d+26.12.01.08.57
+      ref: boost-random/1.92.0-a.d+26.12.03.14.46
     - header: true
       public: true
       ref: boost-range/1.92.0-a.d+26.02.19.10.17

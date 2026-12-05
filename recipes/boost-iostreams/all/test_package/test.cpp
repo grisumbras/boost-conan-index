@@ -1,4 +1,4 @@
-#include <boost/iostreams/get.hpp>
+#include <boost/iostreams/slice.hpp>
 
 int main()
 {

@@ -801,7 +801,7 @@ sources:
       ref: boost-iterator/1.92.0-a.d+26.10.03.00.17
     - header: false
       public: false
-      ref: boost-charconv/1.92.0-a.d+26.11.19.12.54
+      ref: boost-charconv/1.92.0-a.d+26.12.05.10.40
     - header: true
       public: false
       ref: boost-predef/1.92.0-a.d+26.10.27.08.43
