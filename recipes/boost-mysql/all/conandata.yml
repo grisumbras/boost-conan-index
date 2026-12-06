@@ -1789,7 +1789,7 @@ sources:
       ref: boost-config/1.92.0-a.d+26.10.25.13.52
     - header: true
       public: true
-      ref: boost-container/1.92.0-a.d+26.12.04.11.04
+      ref: boost-container/1.92.0-a.d+26.12.06.01.29
     - header: true
       public: true
       ref: boost-core/1.92.0-a.d+26.11.25.02.15
@@ -1813,7 +1813,7 @@ sources:
       ref: boost-pfr/1.92.0-a.d+26.11.01.08.01
     - header: true
       public: true
-      ref: boost-system/1.92.0-a.d+26.10.22.16.04
+      ref: boost-system/1.92.0-a.d+26.12.06.17.24
     - header: true
       public: true
       ref: boost-throw_exception/1.92.0-a.d+26.01.24.21.38

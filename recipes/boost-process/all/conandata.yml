@@ -1485,13 +1485,13 @@ sources:
       ref: boost-iterator/1.92.0-a.d+26.10.03.00.17
     - header: true
       public: true
-      ref: boost-move/1.92.0-a.d+26.12.04.00.03
+      ref: boost-move/1.92.0-a.d+26.12.06.12.00
     - header: true
       public: true
       ref: boost-optional/1.92.0-a.d+26.07.17.00.19
     - header: true
       public: true
-      ref: boost-system/1.92.0-a.d+26.10.22.16.04
+      ref: boost-system/1.92.0-a.d+26.12.06.17.24
     - header: true
       public: true
       ref: boost-throw_exception/1.92.0-a.d+26.01.24.21.38

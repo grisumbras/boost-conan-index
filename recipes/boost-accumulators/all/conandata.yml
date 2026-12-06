@@ -909,7 +909,7 @@ sources:
       ref: boost-assert/1.92.0-a.d+26.11.01.12.36
     - header: true
       public: true
-      ref: boost-circular_buffer/1.92.0-a.d+26.12.02.19.30
+      ref: boost-circular_buffer/1.92.0-a.d+26.12.06.22.22
     - header: true
       public: true
       ref: boost-concept_check/1.92.0-a.d+26.01.22.22.44
