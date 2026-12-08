@@ -681,13 +681,13 @@ sources:
       ref: boost-container_hash/1.92.0-a.d+26.11.23.09.56
     - header: true
       public: true
-      ref: boost-core/1.92.0-a.d+26.11.25.02.15
+      ref: boost-core/1.92.0-a.d+26.12.07.18.27
     - header: true
       public: true
       ref: boost-detail/1.92.0-a.d+26.10.03.00.15
     - header: true
       public: true
-      ref: boost-interprocess/1.92.0-a.d+26.12.06.01.25
+      ref: boost-interprocess/1.92.0-a.d+26.12.06.23.10
     - header: true
       public: true
       ref: boost-mpl/1.92.0-a.d+26.06.29.19.16

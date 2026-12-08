@@ -1863,7 +1863,7 @@ sources:
       ref: boost-config/1.92.0-a.d+26.10.25.13.52
     - header: true
       public: true
-      ref: boost-core/1.92.0-a.d+26.11.25.02.15
+      ref: boost-core/1.92.0-a.d+26.12.07.18.27
     - header: true
       public: true
       ref: boost-mp11/1.92.0-a.d+26.08.15.00.22
@@ -1872,7 +1872,7 @@ sources:
       ref: boost-optional/1.92.0-a.d+26.07.17.00.19
     - header: true
       public: true
-      ref: boost-system/1.92.0-a.d+26.12.06.17.24
+      ref: boost-system/1.92.0-a.d+26.12.06.20.21
     - header: true
       public: true
       ref: boost-type_traits/1.92.0-a.d+26.01.23.18.36

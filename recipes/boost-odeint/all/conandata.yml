@@ -1023,7 +1023,7 @@ sources:
       ref: boost-config/1.92.0-a.d+26.10.25.13.52
     - header: true
       public: true
-      ref: boost-core/1.92.0-a.d+26.11.25.02.15
+      ref: boost-core/1.92.0-a.d+26.12.07.18.27
     - header: true
       public: true
       ref: boost-fusion/1.92.0-a.d+26.05.14.03.47
@@ -1032,7 +1032,7 @@ sources:
       ref: boost-iterator/1.92.0-a.d+26.10.03.00.17
     - header: false
       public: true
-      ref: boost-math/1.92.0-a.d+26.12.06.07.36
+      ref: boost-math/1.92.0-a.d+26.12.06.14.52
     - header: false
       public: true
       ref: boost-mpi/1.92.0-a.d+26.08.14.15.46

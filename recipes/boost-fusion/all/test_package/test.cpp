@@ -1,4 +1,4 @@
-#include <boost/fusion/iterator.hpp>
+#include <boost/fusion/algorithm.hpp>
 
 int main()
 {

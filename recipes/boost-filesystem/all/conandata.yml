@@ -1764,7 +1764,7 @@ sources:
       ref: boost-smart_ptr/1.92.0-a.d+26.01.23.02.21
     - header: true
       public: true
-      ref: boost-system/1.92.0-a.d+26.12.06.17.24
+      ref: boost-system/1.92.0-a.d+26.12.06.20.21
     - header: true
       public: true
       ref: boost-type_traits/1.92.0-a.d+26.01.23.18.36
@@ -1773,7 +1773,7 @@ sources:
       ref: boost-atomic/1.92.0-a.d+26.10.03.00.12
     - header: true
       public: false
-      ref: boost-core/1.92.0-a.d+26.11.25.02.15
+      ref: boost-core/1.92.0-a.d+26.12.07.18.27
     - header: true
       public: false
       ref: boost-predef/1.92.0-a.d+26.10.27.08.43

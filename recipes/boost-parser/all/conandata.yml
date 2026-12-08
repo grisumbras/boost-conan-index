@@ -549,6 +549,27 @@ sources:
       kind: header-library
       name: boost_parser
     url: https://github.com/boostorg/parser.git
+  1.92.0-a.d+26.12.06.17.37:
+    commit: 0509afd4786716d3c6901b035400ffe72e5f5a45
+    cxxstd: '17'
+    dependencies:
+    - header: true
+      public: true
+      ref: boost-assert/1.92.0-a.d+26.11.01.12.36
+    - header: false
+      public: true
+      ref: boost-charconv/1.92.0-a.d+26.12.05.10.40
+    - header: true
+      public: true
+      ref: boost-hana/1.92.0-a.d+25.07.03.23.00
+    - header: true
+      public: true
+      ref: boost-type_index/1.92.0-a.d+26.11.02.11.18
+    targets:
+    - dependencies: []
+      kind: header-library
+      name: boost_parser
+    url: https://github.com/boostorg/parser.git
   1.92.0-a.m+26.02.15.16.03:
     commit: 202b991f982f0d27e5f0f2a93acabc9dad7c8288
     cxxstd: '17'

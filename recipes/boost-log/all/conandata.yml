@@ -2922,7 +2922,7 @@ sources:
       ref: boost-config/1.92.0-a.d+26.10.25.13.52
     - header: true
       public: true
-      ref: boost-core/1.92.0-a.d+26.11.25.02.15
+      ref: boost-core/1.92.0-a.d+26.12.07.18.27
     - header: false
       public: true
       ref: boost-date_time/1.92.0-a.d+26.06.01.01.52
@@ -2940,13 +2940,13 @@ sources:
       ref: boost-fusion/1.92.0-a.d+26.05.14.03.47
     - header: true
       public: true
-      ref: boost-intrusive/1.92.0-a.d+26.11.22.11.29
+      ref: boost-intrusive/1.92.0-a.d+26.12.07.00.05
     - header: true
       public: true
       ref: boost-iterator/1.92.0-a.d+26.10.03.00.17
     - header: true
       public: true
-      ref: boost-move/1.92.0-a.d+26.12.06.12.00
+      ref: boost-move/1.92.0-a.d+26.12.07.23.58
     - header: true
       public: true
       ref: boost-mpl/1.92.0-a.d+26.06.29.19.16
@@ -2982,7 +2982,7 @@ sources:
       ref: boost-spirit/1.92.0-a.d+26.10.29.11.32
     - header: true
       public: true
-      ref: boost-system/1.92.0-a.d+26.12.06.17.24
+      ref: boost-system/1.92.0-a.d+26.12.06.20.21
     - header: false
       public: true
       ref: boost-thread/1.92.0-a.d+26.11.14.05.21
@@ -3012,7 +3012,7 @@ sources:
       ref: boost-asio/1.92.0-a.d+26.12.02.22.16
     - header: true
       public: false
-      ref: boost-interprocess/1.92.0-a.d+26.12.06.01.25
+      ref: boost-interprocess/1.92.0-a.d+26.12.06.23.10
     - header: true
       public: false
       ref: boost-io/1.92.0-a.d+26.01.22.22.15

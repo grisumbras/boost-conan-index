@@ -930,7 +930,7 @@ sources:
       ref: boost-config/1.92.0-a.d+26.10.25.13.52
     - header: true
       public: true
-      ref: boost-core/1.92.0-a.d+26.11.25.02.15
+      ref: boost-core/1.92.0-a.d+26.12.07.18.27
     - header: true
       public: true
       ref: boost-function/1.92.0-a.d+26.01.23.05.06
@@ -939,7 +939,7 @@ sources:
       ref: boost-iterator/1.92.0-a.d+26.10.03.00.17
     - header: true
       public: true
-      ref: boost-move/1.92.0-a.d+26.12.06.12.00
+      ref: boost-move/1.92.0-a.d+26.12.07.23.58
     - header: true
       public: true
       ref: boost-mpl/1.92.0-a.d+26.06.29.19.16

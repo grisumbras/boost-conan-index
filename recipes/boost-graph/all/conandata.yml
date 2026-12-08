@@ -3864,13 +3864,13 @@ sources:
       ref: boost-container_hash/1.92.0-a.d+26.11.23.09.56
     - header: true
       public: true
-      ref: boost-core/1.92.0-a.d+26.11.25.02.15
+      ref: boost-core/1.92.0-a.d+26.12.07.18.27
     - header: true
       public: true
       ref: boost-detail/1.92.0-a.d+26.10.03.00.15
     - header: true
       public: true
-      ref: boost-int128/1.92.0-a.d+26.12.05.14.47
+      ref: boost-int128/1.92.0-a.d+26.12.07.12.46
     - header: true
       public: true
       ref: boost-integer/1.92.0-a.d+26.11.06.16.16

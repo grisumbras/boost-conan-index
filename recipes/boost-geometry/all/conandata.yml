@@ -3207,10 +3207,10 @@ sources:
       ref: boost-config/1.92.0-a.d+26.10.25.13.52
     - header: true
       public: true
-      ref: boost-container/1.92.0-a.d+26.12.06.01.29
+      ref: boost-container/1.92.0-a.d+26.12.06.23.54
     - header: true
       public: true
-      ref: boost-core/1.92.0-a.d+26.11.25.02.15
+      ref: boost-core/1.92.0-a.d+26.12.07.18.27
     - header: true
       public: true
       ref: boost-endian/1.92.0-a.d+26.01.23.05.36
@@ -3231,7 +3231,7 @@ sources:
       ref: boost-lexical_cast/1.92.0-a.d+26.09.18.10.30
     - header: false
       public: true
-      ref: boost-math/1.92.0-a.d+26.12.06.07.36
+      ref: boost-math/1.92.0-a.d+26.12.06.14.52
     - header: true
       public: true
       ref: boost-mpl/1.92.0-a.d+26.06.29.19.16

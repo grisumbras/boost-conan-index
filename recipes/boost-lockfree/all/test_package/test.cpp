@@ -1,4 +1,4 @@
-#include <boost/lockfree/spsc_queue.hpp>
+#include <boost/lockfree/stack.hpp>
 
 int main()
 {

@@ -1443,13 +1443,13 @@ sources:
       ref: boost-config/1.92.0-a.d+26.10.25.13.52
     - header: true
       public: true
-      ref: boost-container/1.92.0-a.d+26.12.06.01.29
+      ref: boost-container/1.92.0-a.d+26.12.06.23.54
     - header: true
       public: true
       ref: boost-container_hash/1.92.0-a.d+26.11.23.09.56
     - header: true
       public: true
-      ref: boost-core/1.92.0-a.d+26.11.25.02.15
+      ref: boost-core/1.92.0-a.d+26.12.07.18.27
     - header: false
       public: true
       ref: boost-date_time/1.92.0-a.d+26.06.01.01.52
@@ -1464,7 +1464,7 @@ sources:
       ref: boost-io/1.92.0-a.d+26.01.22.22.15
     - header: true
       public: true
-      ref: boost-move/1.92.0-a.d+26.12.06.12.00
+      ref: boost-move/1.92.0-a.d+26.12.07.23.58
     - header: true
       public: true
       ref: boost-optional/1.92.0-a.d+26.07.17.00.19
@@ -1479,7 +1479,7 @@ sources:
       ref: boost-smart_ptr/1.92.0-a.d+26.01.23.02.21
     - header: true
       public: true
-      ref: boost-system/1.92.0-a.d+26.12.06.17.24
+      ref: boost-system/1.92.0-a.d+26.12.06.20.21
     - header: true
       public: true
       ref: boost-throw_exception/1.92.0-a.d+26.01.24.21.38
