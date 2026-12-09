@@ -918,7 +918,7 @@ sources:
       ref: boost-lambda/1.92.0-a.d+26.05.13.21.03
     - header: true
       public: true
-      ref: boost-mp11/1.92.0-a.d+26.08.15.00.22
+      ref: boost-mp11/1.92.0-a.d+26.12.08.19.41
     - header: true
       public: true
       ref: boost-mpl/1.92.0-a.d+26.06.29.19.16

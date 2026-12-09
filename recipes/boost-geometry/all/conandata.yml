@@ -3231,13 +3231,13 @@ sources:
       ref: boost-lexical_cast/1.92.0-a.d+26.09.18.10.30
     - header: false
       public: true
-      ref: boost-math/1.92.0-a.d+26.12.06.14.52
+      ref: boost-math/1.92.0-a.d+26.12.08.12.28
     - header: true
       public: true
       ref: boost-mpl/1.92.0-a.d+26.06.29.19.16
     - header: true
       public: true
-      ref: boost-multiprecision/1.92.0-a.d+26.10.29.05.41
+      ref: boost-multiprecision/1.92.0-a.d+26.12.08.15.18
     - header: true
       public: true
       ref: boost-numeric_conversion/1.92.0-a.d+25.06.26.07.40
