@@ -1829,6 +1829,67 @@ sources:
       kind: header-library
       name: boost_mysql
     url: https://github.com/boostorg/mysql.git
+  1.92.0-a.d+26.12.09.11.10:
+    commit: f567d8558b8ca35f37508a7a384710518b789fd3
+    cxxstd: '11'
+    dependencies:
+    - header: true
+      public: true
+      ref: boost-asio/1.92.0-a.d+26.12.02.22.16
+    - header: true
+      public: true
+      ref: boost-assert/1.92.0-a.d+26.11.01.12.36
+    - header: false
+      public: true
+      ref: boost-charconv/1.92.0-a.d+26.12.05.10.40
+    - header: true
+      public: true
+      ref: boost-compat/1.92.0-a.d+26.01.24.12.40
+    - header: true
+      public: true
+      ref: boost-config/1.92.0-a.d+26.10.25.13.52
+    - header: true
+      public: true
+      ref: boost-container/1.92.0-a.d+26.12.09.22.42
+    - header: true
+      public: true
+      ref: boost-core/1.92.0-a.d+26.12.07.18.27
+    - header: true
+      public: true
+      ref: boost-describe/1.92.0-a.d+26.10.26.18.26
+    - header: true
+      public: true
+      ref: boost-endian/1.92.0-a.d+26.01.23.05.36
+    - header: true
+      public: true
+      ref: boost-intrusive/1.92.0-a.d+26.12.09.23.48
+    - header: true
+      public: true
+      ref: boost-mp11/1.92.0-a.d+26.12.09.16.05
+    - header: true
+      public: true
+      ref: boost-optional/1.92.0-a.d+26.07.17.00.19
+    - header: true
+      public: true
+      ref: boost-pfr/1.92.0-a.d+26.11.01.08.01
+    - header: true
+      public: true
+      ref: boost-system/1.92.0-a.d+26.12.06.20.21
+    - header: true
+      public: true
+      ref: boost-throw_exception/1.92.0-a.d+26.01.24.21.38
+    - header: true
+      public: true
+      ref: boost-variant2/1.92.0-a.d+26.12.05.18.56
+    - header: false
+      public: true
+      ref: openssl/[*]
+    targets:
+    - dependencies:
+      - openssl::ssl
+      kind: header-library
+      name: boost_mysql
+    url: https://github.com/boostorg/mysql.git
   1.92.0-a.m+26.03.28.23.26:
     commit: c20a0410fd6141f1e590828a810de4aae6b07a98
     cxxstd: '11'

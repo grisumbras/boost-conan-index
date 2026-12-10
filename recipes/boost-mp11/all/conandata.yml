@@ -309,6 +309,15 @@ sources:
       kind: header-library
       name: boost_mp11
     url: https://github.com/boostorg/mp11.git
+  1.92.0-a.d+26.12.09.16.05:
+    commit: 6319548389750d71e9e0440ffb6a5b6c230796fd
+    cxxstd: '11'
+    dependencies: []
+    targets:
+    - dependencies: []
+      kind: header-library
+      name: boost_mp11
+    url: https://github.com/boostorg/mp11.git
   1.92.0-a.m+26.04.24.21.29:
     commit: c3eba6ac6be2e21af33a1b2ec97634cd01bcc447
     cxxstd: '11'

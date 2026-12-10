@@ -1,4 +1,4 @@
-#include <boost/mpl/stable_partition.hpp>
+#include <boost/mpl/eval_if.hpp>
 
 int main()
 {

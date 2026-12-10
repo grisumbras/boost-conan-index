@@ -3882,7 +3882,7 @@ sources:
       ref: boost-lexical_cast/1.92.0-a.d+26.09.18.10.30
     - header: true
       public: true
-      ref: boost-mp11/1.92.0-a.d+26.12.08.19.41
+      ref: boost-mp11/1.92.0-a.d+26.12.09.16.05
     - header: true
       public: true
       ref: boost-mpl/1.92.0-a.d+26.06.29.19.16

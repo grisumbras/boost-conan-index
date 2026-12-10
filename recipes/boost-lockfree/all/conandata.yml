@@ -1138,6 +1138,39 @@ sources:
       kind: header-library
       name: boost_lockfree
     url: https://github.com/boostorg/lockfree.git
+  1.92.0-a.m+26.10.25.05.56:
+    commit: d0172a27422e0c6359ab9fbcd7942aa9ba724103
+    cxxstd: '14'
+    dependencies:
+    - header: true
+      public: true
+      ref: boost-align/1.92.0-a.m+26.02.21.13.50
+    - header: true
+      public: true
+      ref: boost-assert/1.92.0-a.m+26.11.01.12.36
+    - header: false
+      public: true
+      ref: boost-atomic/1.92.0-a.m+26.10.03.00.12
+    - header: true
+      public: true
+      ref: boost-config/1.92.0-a.m+26.10.25.13.52
+    - header: true
+      public: true
+      ref: boost-core/1.92.0-a.m+26.11.25.02.15
+    - header: true
+      public: true
+      ref: boost-parameter/1.92.0-a.m+26.10.03.00.20
+    - header: true
+      public: true
+      ref: boost-predef/1.92.0-a.m+26.10.27.08.43
+    - header: true
+      public: true
+      ref: boost-throw_exception/1.92.0-a.m+26.01.24.21.38
+    targets:
+    - dependencies: []
+      kind: header-library
+      name: boost_lockfree
+    url: https://github.com/boostorg/lockfree.git
   1.92.0-b.1:
     commit: 9a06cd191f3226d4b77a1bc304df991ab470246f
     cxxstd: '14'

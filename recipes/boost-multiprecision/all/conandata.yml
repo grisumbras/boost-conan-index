@@ -888,7 +888,7 @@ sources:
       ref: boost-lexical_cast/1.92.0-a.d+26.09.18.10.30
     - header: false
       public: true
-      ref: boost-math/1.92.0-a.d+26.12.08.12.28
+      ref: boost-math/1.92.0-a.d+26.12.09.19.58
     - header: true
       public: true
       ref: boost-predef/1.92.0-a.d+26.10.27.08.43
@@ -977,6 +977,42 @@ sources:
     url: https://github.com/boostorg/multiprecision.git
   1.92.0-a.m+26.10.29.11.16:
     commit: 5305acffeae563ff0f2c379970449a641d07992e
+    cxxstd: '14'
+    dependencies:
+    - header: true
+      public: true
+      ref: boost-assert/1.92.0-a.m+26.11.01.12.36
+    - header: true
+      public: true
+      ref: boost-config/1.92.0-a.m+26.10.25.13.52
+    - header: true
+      public: true
+      ref: boost-core/1.92.0-a.m+26.11.25.02.15
+    - header: true
+      public: true
+      ref: boost-integer/1.92.0-a.m+26.11.06.16.16
+    - header: true
+      public: true
+      ref: boost-lexical_cast/1.92.0-a.m+26.09.18.10.30
+    - header: false
+      public: true
+      ref: boost-math/1.92.0-a.m+26.11.28.13.58
+    - header: true
+      public: true
+      ref: boost-predef/1.92.0-a.m+26.10.27.08.43
+    - header: false
+      public: true
+      ref: boost-random/1.92.0-a.m+26.10.29.07.55
+    - header: true
+      public: true
+      ref: boost-throw_exception/1.92.0-a.m+26.01.24.21.38
+    targets:
+    - dependencies: []
+      kind: header-library
+      name: boost_multiprecision
+    url: https://github.com/boostorg/multiprecision.git
+  1.92.0-a.m+26.12.08.21.20:
+    commit: a585504efa59a27ab9c1a2d4f1daca6b152f6588
     cxxstd: '14'
     dependencies:
     - header: true

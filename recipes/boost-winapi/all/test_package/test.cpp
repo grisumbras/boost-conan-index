@@ -1,4 +1,4 @@
-#include <boost/winapi/semaphore.hpp>
+#include <boost/winapi/memory.hpp>
 
 int main()
 {

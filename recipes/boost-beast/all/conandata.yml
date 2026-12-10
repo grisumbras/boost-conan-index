@@ -2091,7 +2091,7 @@ sources:
       ref: boost-config/1.92.0-a.d+26.10.25.13.52
     - header: true
       public: true
-      ref: boost-container/1.92.0-a.d+26.12.06.23.54
+      ref: boost-container/1.92.0-a.d+26.12.09.22.42
     - header: true
       public: true
       ref: boost-container_hash/1.92.0-a.d+26.11.23.09.56
@@ -2103,13 +2103,13 @@ sources:
       ref: boost-endian/1.92.0-a.d+26.01.23.05.36
     - header: true
       public: true
-      ref: boost-intrusive/1.92.0-a.d+26.12.07.00.05
+      ref: boost-intrusive/1.92.0-a.d+26.12.09.23.48
     - header: true
       public: true
       ref: boost-logic/1.92.0-a.d+25.07.02.08.14
     - header: true
       public: true
-      ref: boost-mp11/1.92.0-a.d+26.12.08.19.41
+      ref: boost-mp11/1.92.0-a.d+26.12.09.16.05
     - header: true
       public: true
       ref: boost-optional/1.92.0-a.d+26.07.17.00.19
