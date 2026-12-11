@@ -888,7 +888,7 @@ sources:
       ref: boost-lexical_cast/1.92.0-a.d+26.09.18.10.30
     - header: false
       public: true
-      ref: boost-math/1.92.0-a.d+26.12.09.19.58
+      ref: boost-math/1.92.0-a.d+26.12.09.21.14
     - header: true
       public: true
       ref: boost-predef/1.92.0-a.d+26.10.27.08.43

@@ -1872,7 +1872,7 @@ sources:
       ref: boost-optional/1.92.0-a.d+26.07.17.00.19
     - header: true
       public: true
-      ref: boost-system/1.92.0-a.d+26.12.06.20.21
+      ref: boost-system/1.92.0-a.d+26.12.10.22.20
     - header: true
       public: true
       ref: boost-type_traits/1.92.0-a.d+26.01.23.18.36

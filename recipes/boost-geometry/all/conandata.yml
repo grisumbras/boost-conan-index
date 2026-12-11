@@ -3306,7 +3306,7 @@ sources:
       ref: boost-config/1.92.0-a.d+26.10.25.13.52
     - header: true
       public: true
-      ref: boost-container/1.92.0-a.d+26.12.09.22.42
+      ref: boost-container/1.92.0-a.d+26.12.11.01.03
     - header: true
       public: true
       ref: boost-core/1.92.0-a.d+26.12.07.18.27
@@ -3330,7 +3330,7 @@ sources:
       ref: boost-lexical_cast/1.92.0-a.d+26.09.18.10.30
     - header: false
       public: true
-      ref: boost-math/1.92.0-a.d+26.12.09.19.58
+      ref: boost-math/1.92.0-a.d+26.12.09.21.14
     - header: true
       public: true
       ref: boost-mpl/1.92.0-a.d+26.06.29.19.16
@@ -3357,7 +3357,7 @@ sources:
       ref: boost-rational/1.92.0-a.d+26.01.22.21.05
     - header: false
       public: true
-      ref: boost-serialization/1.92.0-a.d+26.11.24.17.10
+      ref: boost-serialization/1.92.0-a.d+26.12.07.18.54
     - header: false
       public: true
       ref: boost-thread/1.92.0-a.d+26.11.14.05.21

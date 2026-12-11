@@ -453,10 +453,10 @@ sources:
       ref: boost-exception/1.92.0-a.d+26.05.30.15.57
     - header: true
       public: true
-      ref: boost-move/1.92.0-a.d+26.12.09.23.20
+      ref: boost-move/1.92.0-a.d+26.12.10.22.43
     - header: true
       public: true
-      ref: boost-system/1.92.0-a.d+26.12.06.20.21
+      ref: boost-system/1.92.0-a.d+26.12.10.22.20
     - header: true
       public: true
       ref: boost-throw_exception/1.92.0-a.d+26.01.24.21.38
