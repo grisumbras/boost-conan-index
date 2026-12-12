@@ -615,7 +615,7 @@ sources:
       ref: boost-core/1.92.0-a.d+26.12.07.18.27
     - header: false
       public: true
-      ref: boost-math/1.92.0-a.d+26.12.09.21.14
+      ref: boost-math/1.92.0-a.d+26.12.11.09.23
     - header: true
       public: true
       ref: boost-mp11/1.92.0-a.d+26.12.09.16.05
