@@ -1068,7 +1068,7 @@ sources:
       ref: boost-core/1.92.0-a.d+26.12.07.18.27
     - header: false
       public: true
-      ref: boost-filesystem/1.92.0-a.d+26.10.20.22.35
+      ref: boost-filesystem/1.92.0-a.d+26.12.12.05.40
     - header: true
       public: true
       ref: boost-format/1.92.0-a.d+25.06.26.19.58
@@ -1098,7 +1098,7 @@ sources:
       ref: boost-serialization/1.92.0-a.d+26.12.07.18.54
     - header: true
       public: true
-      ref: boost-smart_ptr/1.92.0-a.d+26.01.23.02.21
+      ref: boost-smart_ptr/1.92.0-a.d+26.12.12.16.46
     - header: true
       public: true
       ref: boost-spirit/1.92.0-a.d+26.10.29.11.32

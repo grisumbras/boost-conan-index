@@ -709,19 +709,19 @@ sources:
       ref: boost-core/1.92.0-a.d+26.12.07.18.27
     - header: true
       public: true
-      ref: boost-intrusive/1.92.0-a.d+26.12.10.23.39
+      ref: boost-intrusive/1.92.0-a.d+26.12.12.11.18
     - header: true
       public: true
       ref: boost-predef/1.92.0-a.d+26.10.27.08.43
     - header: true
       public: true
-      ref: boost-smart_ptr/1.92.0-a.d+26.01.23.02.21
+      ref: boost-smart_ptr/1.92.0-a.d+26.12.12.16.46
     - header: true
       public: false
       ref: boost-algorithm/1.92.0-a.d+26.11.03.21.59
     - header: false
       public: false
-      ref: boost-filesystem/1.92.0-a.d+26.10.20.22.35
+      ref: boost-filesystem/1.92.0-a.d+26.12.12.05.40
     - header: true
       public: false
       ref: boost-format/1.92.0-a.d+25.06.26.19.58

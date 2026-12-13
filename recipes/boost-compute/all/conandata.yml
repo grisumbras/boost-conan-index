@@ -1236,7 +1236,7 @@ sources:
       ref: boost-core/1.92.0-a.d+26.12.07.18.27
     - header: false
       public: true
-      ref: boost-filesystem/1.92.0-a.d+26.10.20.22.35
+      ref: boost-filesystem/1.92.0-a.d+26.12.12.05.40
     - header: true
       public: true
       ref: boost-function/1.92.0-a.d+26.01.23.05.06
@@ -1272,7 +1272,7 @@ sources:
       ref: boost-range/1.92.0-a.d+26.02.19.10.17
     - header: true
       public: true
-      ref: boost-smart_ptr/1.92.0-a.d+26.01.23.02.21
+      ref: boost-smart_ptr/1.92.0-a.d+26.12.12.16.46
     - header: false
       public: true
       ref: boost-thread/1.92.0-a.d+26.11.14.05.21

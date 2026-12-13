@@ -1443,7 +1443,7 @@ sources:
       ref: boost-config/1.92.0-a.d+26.10.25.13.52
     - header: true
       public: true
-      ref: boost-container/1.92.0-a.d+26.12.11.01.03
+      ref: boost-container/1.92.0-a.d+26.12.12.17.38
     - header: true
       public: true
       ref: boost-container_hash/1.92.0-a.d+26.11.23.09.56
@@ -1464,7 +1464,7 @@ sources:
       ref: boost-io/1.92.0-a.d+26.01.22.22.15
     - header: true
       public: true
-      ref: boost-move/1.92.0-a.d+26.12.10.22.43
+      ref: boost-move/1.92.0-a.d+26.12.12.11.17
     - header: true
       public: true
       ref: boost-optional/1.92.0-a.d+26.07.17.00.19
@@ -1476,7 +1476,7 @@ sources:
       ref: boost-preprocessor/1.92.0-a.d+25.06.09.02.52
     - header: true
       public: true
-      ref: boost-smart_ptr/1.92.0-a.d+26.01.23.02.21
+      ref: boost-smart_ptr/1.92.0-a.d+26.12.12.16.46
     - header: true
       public: true
       ref: boost-system/1.92.0-a.d+26.12.10.22.20

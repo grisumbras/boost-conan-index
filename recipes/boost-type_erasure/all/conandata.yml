@@ -594,7 +594,7 @@ sources:
       ref: boost-preprocessor/1.92.0-a.d+25.06.09.02.52
     - header: true
       public: true
-      ref: boost-smart_ptr/1.92.0-a.d+26.01.23.02.21
+      ref: boost-smart_ptr/1.92.0-a.d+26.12.12.16.46
     - header: true
       public: true
       ref: boost-throw_exception/1.92.0-a.d+26.01.24.21.38

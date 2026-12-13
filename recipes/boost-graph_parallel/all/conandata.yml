@@ -1329,7 +1329,7 @@ sources:
       ref: boost-dynamic_bitset/1.92.0-a.d+26.12.03.17.08
     - header: false
       public: true
-      ref: boost-filesystem/1.92.0-a.d+26.10.20.22.35
+      ref: boost-filesystem/1.92.0-a.d+26.12.12.05.40
     - header: true
       public: true
       ref: boost-foreach/1.92.0-a.d+25.05.02.19.11
@@ -1368,7 +1368,7 @@ sources:
       ref: boost-serialization/1.92.0-a.d+26.12.07.18.54
     - header: true
       public: true
-      ref: boost-smart_ptr/1.92.0-a.d+26.01.23.02.21
+      ref: boost-smart_ptr/1.92.0-a.d+26.12.12.16.46
     - header: true
       public: true
       ref: boost-tuple/1.92.0-a.d+26.02.19.13.44

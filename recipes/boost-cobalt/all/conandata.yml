@@ -1867,7 +1867,7 @@ sources:
       ref: boost-config/1.92.0-a.d+26.10.25.13.52
     - header: true
       public: true
-      ref: boost-container/1.92.0-a.d+26.12.11.01.03
+      ref: boost-container/1.92.0-a.d+26.12.12.17.38
     - header: false
       public: true
       ref: boost-context/1.92.0-a.d+26.11.26.17.19
@@ -1879,7 +1879,7 @@ sources:
       ref: boost-endian/1.92.0-a.d+26.01.23.05.36
     - header: true
       public: true
-      ref: boost-intrusive/1.92.0-a.d+26.12.10.23.39
+      ref: boost-intrusive/1.92.0-a.d+26.12.12.11.18
     - header: true
       public: true
       ref: boost-mp11/1.92.0-a.d+26.12.09.16.05
@@ -1888,7 +1888,7 @@ sources:
       ref: boost-preprocessor/1.92.0-a.d+25.06.09.02.52
     - header: true
       public: true
-      ref: boost-smart_ptr/1.92.0-a.d+26.01.23.02.21
+      ref: boost-smart_ptr/1.92.0-a.d+26.12.12.16.46
     - header: true
       public: true
       ref: boost-static_string/1.92.0-a.d+26.04.24.07.02

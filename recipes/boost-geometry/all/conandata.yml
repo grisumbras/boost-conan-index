@@ -3405,7 +3405,7 @@ sources:
       ref: boost-config/1.92.0-a.d+26.10.25.13.52
     - header: true
       public: true
-      ref: boost-container/1.92.0-a.d+26.12.11.01.03
+      ref: boost-container/1.92.0-a.d+26.12.12.17.38
     - header: true
       public: true
       ref: boost-core/1.92.0-a.d+26.12.07.18.27
@@ -3435,7 +3435,7 @@ sources:
       ref: boost-mpl/1.92.0-a.d+26.06.29.19.16
     - header: true
       public: true
-      ref: boost-multiprecision/1.92.0-a.d+26.12.08.15.18
+      ref: boost-multiprecision/1.92.0-a.d+26.12.12.17.40
     - header: true
       public: true
       ref: boost-numeric_conversion/1.92.0-a.d+25.06.26.07.40

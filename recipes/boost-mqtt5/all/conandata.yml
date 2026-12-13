@@ -1347,7 +1347,7 @@ sources:
       ref: boost-beast/1.92.0-a.d+26.11.15.10.11
     - header: true
       public: true
-      ref: boost-container/1.92.0-a.d+26.12.11.01.03
+      ref: boost-container/1.92.0-a.d+26.12.12.17.38
     - header: true
       public: true
       ref: boost-core/1.92.0-a.d+26.12.07.18.27
@@ -1362,7 +1362,7 @@ sources:
       ref: boost-range/1.92.0-a.d+26.02.19.10.17
     - header: true
       public: true
-      ref: boost-smart_ptr/1.92.0-a.d+26.01.23.02.21
+      ref: boost-smart_ptr/1.92.0-a.d+26.12.12.16.46
     - header: true
       public: true
       ref: boost-system/1.92.0-a.d+26.12.10.22.20
