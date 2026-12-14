@@ -700,7 +700,7 @@ sources:
       ref: boost-assert/1.92.0-a.d+26.11.01.12.36
     - header: true
       public: true
-      ref: boost-config/1.92.0-a.d+26.10.25.13.52
+      ref: boost-config/1.92.0-a.d+26.12.13.21.02
     - header: false
       public: true
       ref: boost-context/1.92.0-a.d+26.11.26.17.19
@@ -709,7 +709,7 @@ sources:
       ref: boost-core/1.92.0-a.d+26.12.07.18.27
     - header: true
       public: true
-      ref: boost-intrusive/1.92.0-a.d+26.12.12.11.18
+      ref: boost-intrusive/1.92.0-a.d+26.12.13.23.52
     - header: true
       public: true
       ref: boost-predef/1.92.0-a.d+26.10.27.08.43
@@ -915,7 +915,7 @@ sources:
       ref: boost-assert/1.92.0-a.m+26.11.01.12.36
     - header: true
       public: true
-      ref: boost-config/1.92.0-a.m+26.10.25.13.52
+      ref: boost-config/1.92.0-a.m+26.12.13.21.02
     - header: false
       public: true
       ref: boost-context/1.92.0-a.m+26.11.26.17.19
@@ -936,7 +936,7 @@ sources:
       ref: boost-algorithm/1.92.0-a.m+26.11.04.17.12
     - header: false
       public: false
-      ref: boost-filesystem/1.92.0-a.m+26.10.20.22.35
+      ref: boost-filesystem/1.92.0-a.m+26.12.12.05.40
     - header: true
       public: false
       ref: boost-format/1.92.0-a.m+25.01.02.11.49

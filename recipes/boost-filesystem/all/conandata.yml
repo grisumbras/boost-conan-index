@@ -1797,7 +1797,7 @@ sources:
       ref: boost-assert/1.92.0-a.d+26.11.01.12.36
     - header: true
       public: true
-      ref: boost-config/1.92.0-a.d+26.10.25.13.52
+      ref: boost-config/1.92.0-a.d+26.12.13.21.02
     - header: true
       public: true
       ref: boost-container_hash/1.92.0-a.d+26.11.23.09.56
@@ -2053,6 +2053,57 @@ sources:
     - header: true
       public: true
       ref: boost-config/1.92.0-a.m+26.10.25.13.52
+    - header: true
+      public: true
+      ref: boost-container_hash/1.92.0-a.m+26.11.23.09.56
+    - header: true
+      public: true
+      ref: boost-detail/1.92.0-a.m+26.10.03.00.15
+    - header: true
+      public: true
+      ref: boost-io/1.92.0-a.m+26.01.22.22.15
+    - header: true
+      public: true
+      ref: boost-iterator/1.92.0-a.m+26.10.03.00.17
+    - header: true
+      public: true
+      ref: boost-smart_ptr/1.92.0-a.m+26.01.23.02.21
+    - header: true
+      public: true
+      ref: boost-system/1.92.0-a.m+26.10.22.16.04
+    - header: true
+      public: true
+      ref: boost-type_traits/1.92.0-a.m+26.01.23.18.36
+    - header: false
+      public: false
+      ref: boost-atomic/1.92.0-a.m+26.10.03.00.12
+    - header: true
+      public: false
+      ref: boost-core/1.92.0-a.m+26.11.25.02.15
+    - header: true
+      public: false
+      ref: boost-predef/1.92.0-a.m+26.10.27.08.43
+    - header: true
+      public: false
+      ref: boost-scope/1.92.0-a.m+26.11.22.01.40
+    - header: true
+      public: false
+      ref: boost-winapi/1.92.0-a.m+25.08.25.19.08
+    targets:
+    - dependencies: []
+      kind: library
+      name: boost_filesystem
+    url: https://github.com/boostorg/filesystem.git
+  1.92.0-a.m+26.12.12.05.40:
+    commit: 69544404254bb7040d74face2c8e2de2a0690c05
+    cxxstd: '11'
+    dependencies:
+    - header: true
+      public: true
+      ref: boost-assert/1.92.0-a.m+26.11.01.12.36
+    - header: true
+      public: true
+      ref: boost-config/1.92.0-a.m+26.12.13.21.02
     - header: true
       public: true
       ref: boost-container_hash/1.92.0-a.m+26.11.23.09.56

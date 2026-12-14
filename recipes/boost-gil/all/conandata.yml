@@ -1230,7 +1230,7 @@ sources:
       ref: boost-concept_check/1.92.0-a.d+26.01.22.22.44
     - header: true
       public: true
-      ref: boost-config/1.92.0-a.d+26.10.25.13.52
+      ref: boost-config/1.92.0-a.d+26.12.13.21.02
     - header: true
       public: true
       ref: boost-container_hash/1.92.0-a.d+26.11.23.09.56
@@ -1320,7 +1320,7 @@ sources:
       ref: boost-concept_check/1.92.0-a.m+26.01.22.22.44
     - header: true
       public: true
-      ref: boost-config/1.92.0-a.m+26.10.25.13.52
+      ref: boost-config/1.92.0-a.m+26.12.13.21.02
     - header: true
       public: true
       ref: boost-container_hash/1.92.0-a.m+26.11.23.09.56
@@ -1329,7 +1329,7 @@ sources:
       ref: boost-core/1.92.0-a.m+26.11.25.02.15
     - header: false
       public: true
-      ref: boost-filesystem/1.92.0-a.m+26.10.20.22.35
+      ref: boost-filesystem/1.92.0-a.m+26.12.12.05.40
     - header: true
       public: true
       ref: boost-integer/1.92.0-a.m+26.11.06.16.16

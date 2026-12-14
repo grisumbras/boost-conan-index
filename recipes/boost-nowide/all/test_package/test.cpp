@@ -1,4 +1,4 @@
-#include <boost/nowide/config.hpp>
+#include <boost/nowide/stackstring.hpp>
 
 int main()
 {

@@ -615,6 +615,57 @@ sources:
       kind: library
       name: boost_type_erasure
     url: https://github.com/boostorg/type_erasure.git
+  1.92.0-a.d+26.12.13.03.16:
+    commit: c8f214e8d04d95739be25baa6f9aa01411f27b08
+    cxxstd: '11'
+    dependencies:
+    - header: true
+      public: true
+      ref: boost-assert/1.92.0-a.d+26.11.01.12.36
+    - header: true
+      public: true
+      ref: boost-config/1.92.0-a.d+26.12.13.21.02
+    - header: true
+      public: true
+      ref: boost-core/1.92.0-a.d+26.12.07.18.27
+    - header: true
+      public: true
+      ref: boost-fusion/1.92.0-a.d+26.05.14.03.47
+    - header: true
+      public: true
+      ref: boost-iterator/1.92.0-a.d+26.10.03.00.17
+    - header: true
+      public: true
+      ref: boost-mp11/1.92.0-a.d+26.12.09.16.05
+    - header: true
+      public: true
+      ref: boost-mpl/1.92.0-a.d+26.06.29.19.16
+    - header: true
+      public: true
+      ref: boost-preprocessor/1.92.0-a.d+25.06.09.02.52
+    - header: true
+      public: true
+      ref: boost-smart_ptr/1.92.0-a.d+26.12.12.16.46
+    - header: true
+      public: true
+      ref: boost-throw_exception/1.92.0-a.d+26.01.24.21.38
+    - header: true
+      public: true
+      ref: boost-type_traits/1.92.0-a.d+26.01.23.18.36
+    - header: true
+      public: true
+      ref: boost-typeof/1.92.0-a.d+26.02.03.04.18
+    - header: true
+      public: true
+      ref: boost-vmd/1.92.0-a.d+25.05.02.19.25
+    - header: false
+      public: false
+      ref: boost-thread/1.92.0-a.d+26.11.14.05.21
+    targets:
+    - dependencies: []
+      kind: library
+      name: boost_type_erasure
+    url: https://github.com/boostorg/type_erasure.git
   1.92.0-a.m+25.05.04.19.28:
     commit: 5281f14d3cb59f978c8cb6cbb90ce92dde4e3e13
     cxxstd: '03'
@@ -624,7 +675,7 @@ sources:
       ref: boost-assert/1.92.0-a.m+26.11.01.12.36
     - header: true
       public: true
-      ref: boost-config/1.92.0-a.m+26.10.25.13.52
+      ref: boost-config/1.92.0-a.m+26.12.13.21.02
     - header: true
       public: true
       ref: boost-core/1.92.0-a.m+26.11.25.02.15

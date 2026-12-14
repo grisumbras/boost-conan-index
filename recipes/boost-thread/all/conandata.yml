@@ -1440,10 +1440,10 @@ sources:
       ref: boost-concept_check/1.92.0-a.d+26.01.22.22.44
     - header: true
       public: true
-      ref: boost-config/1.92.0-a.d+26.10.25.13.52
+      ref: boost-config/1.92.0-a.d+26.12.13.21.02
     - header: true
       public: true
-      ref: boost-container/1.92.0-a.d+26.12.12.17.38
+      ref: boost-container/1.92.0-a.d+26.12.13.23.03
     - header: true
       public: true
       ref: boost-container_hash/1.92.0-a.d+26.11.23.09.56
@@ -1464,7 +1464,7 @@ sources:
       ref: boost-io/1.92.0-a.d+26.01.22.22.15
     - header: true
       public: true
-      ref: boost-move/1.92.0-a.d+26.12.12.11.17
+      ref: boost-move/1.92.0-a.d+26.12.13.17.40
     - header: true
       public: true
       ref: boost-optional/1.92.0-a.d+26.07.17.00.19
@@ -1764,7 +1764,7 @@ sources:
       ref: boost-concept_check/1.92.0-a.m+26.01.22.22.44
     - header: true
       public: true
-      ref: boost-config/1.92.0-a.m+26.10.25.13.52
+      ref: boost-config/1.92.0-a.m+26.12.13.21.02
     - header: true
       public: true
       ref: boost-container/1.92.0-a.m+26.11.21.19.21

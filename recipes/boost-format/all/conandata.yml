@@ -342,7 +342,7 @@ sources:
       ref: boost-assert/1.92.0-a.d+26.11.01.12.36
     - header: true
       public: true
-      ref: boost-config/1.92.0-a.d+26.10.25.13.52
+      ref: boost-config/1.92.0-a.d+26.12.13.21.02
     - header: true
       public: true
       ref: boost-core/1.92.0-a.d+26.12.07.18.27
@@ -372,7 +372,7 @@ sources:
       ref: boost-assert/1.92.0-a.m+26.11.01.12.36
     - header: true
       public: true
-      ref: boost-config/1.92.0-a.m+26.10.25.13.52
+      ref: boost-config/1.92.0-a.m+26.12.13.21.02
     - header: true
       public: true
       ref: boost-core/1.92.0-a.m+26.11.25.02.15

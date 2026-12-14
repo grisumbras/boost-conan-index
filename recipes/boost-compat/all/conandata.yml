@@ -453,6 +453,24 @@ sources:
       kind: header-library
       name: boost_compat
     url: https://github.com/boostorg/compat.git
+  1.92.0-a.d+26.12.13.21.28:
+    commit: 8af5736633c325fc48720859ce4791c8304fae71
+    cxxstd: '11'
+    dependencies:
+    - header: true
+      public: true
+      ref: boost-assert/1.92.0-a.d+26.11.01.12.36
+    - header: true
+      public: true
+      ref: boost-config/1.92.0-a.d+26.12.13.21.02
+    - header: true
+      public: true
+      ref: boost-throw_exception/1.92.0-a.d+26.01.24.21.38
+    targets:
+    - dependencies: []
+      kind: header-library
+      name: boost_compat
+    url: https://github.com/boostorg/compat.git
   1.92.0-a.m+26.01.24.12.40:
     commit: 349fb928b5ef800d1b8544cb4c382c39ecde0b3c
     cxxstd: '11'
@@ -462,7 +480,7 @@ sources:
       ref: boost-assert/1.92.0-a.m+26.11.01.12.36
     - header: true
       public: true
-      ref: boost-config/1.92.0-a.m+26.10.25.13.52
+      ref: boost-config/1.92.0-a.m+26.12.13.21.02
     - header: true
       public: true
       ref: boost-throw_exception/1.92.0-a.m+26.01.24.21.38

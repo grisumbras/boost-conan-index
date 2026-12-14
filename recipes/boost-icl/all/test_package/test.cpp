@@ -1,4 +1,4 @@
-#include <boost/icl/interval_set.hpp>
+#include <boost/icl/functors.hpp>
 
 int main()
 {

@@ -1523,7 +1523,7 @@ sources:
       ref: boost-bind/1.92.0-a.d+26.01.03.18.00
     - header: true
       public: true
-      ref: boost-config/1.92.0-a.d+26.10.25.13.52
+      ref: boost-config/1.92.0-a.d+26.12.13.21.02
     - header: true
       public: true
       ref: boost-conversion/1.92.0-a.d+26.08.31.18.02
@@ -1672,7 +1672,7 @@ sources:
       ref: boost-bind/1.92.0-a.m+26.01.03.18.00
     - header: true
       public: true
-      ref: boost-config/1.92.0-a.m+26.10.25.13.52
+      ref: boost-config/1.92.0-a.m+26.12.13.21.02
     - header: true
       public: true
       ref: boost-conversion/1.92.0-a.m+26.08.31.18.02

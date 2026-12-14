@@ -441,10 +441,10 @@ sources:
       ref: boost-assert/1.92.0-a.d+26.11.01.12.36
     - header: true
       public: true
-      ref: boost-config/1.92.0-a.d+26.10.25.13.52
+      ref: boost-config/1.92.0-a.d+26.12.13.21.02
     - header: true
       public: true
-      ref: boost-container/1.92.0-a.d+26.12.12.17.38
+      ref: boost-container/1.92.0-a.d+26.12.13.23.03
     - header: true
       public: true
       ref: boost-core/1.92.0-a.d+26.12.07.18.27
@@ -459,7 +459,7 @@ sources:
       ref: boost-mpl/1.92.0-a.d+26.06.29.19.16
     - header: false
       public: true
-      ref: boost-type_erasure/1.92.0-a.d+25.05.04.19.28
+      ref: boost-type_erasure/1.92.0-a.d+26.12.13.03.16
     - header: true
       public: true
       ref: boost-type_traits/1.92.0-a.d+26.01.23.18.36
@@ -543,7 +543,7 @@ sources:
       ref: boost-assert/1.92.0-a.m+26.11.01.12.36
     - header: true
       public: true
-      ref: boost-config/1.92.0-a.m+26.10.25.13.52
+      ref: boost-config/1.92.0-a.m+26.12.13.21.02
     - header: true
       public: true
       ref: boost-container/1.92.0-a.m+26.11.21.19.21
