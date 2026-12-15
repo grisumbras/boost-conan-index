@@ -996,7 +996,7 @@ sources:
       ref: boost-mpl/1.92.0-a.d+26.06.29.19.16
     - header: true
       public: true
-      ref: boost-optional/1.92.0-a.d+26.07.17.00.19
+      ref: boost-optional/1.92.0-a.d+26.12.15.00.18
     - header: true
       public: true
       ref: boost-preprocessor/1.92.0-a.d+25.06.09.02.52
@@ -1041,7 +1041,7 @@ sources:
       ref: boost-conversion/1.92.0-a.m+26.08.31.18.02
     - header: true
       public: true
-      ref: boost-core/1.92.0-a.m+26.11.25.02.15
+      ref: boost-core/1.92.0-a.m+26.12.07.18.27
     - header: true
       public: true
       ref: boost-detail/1.92.0-a.m+26.10.03.00.15

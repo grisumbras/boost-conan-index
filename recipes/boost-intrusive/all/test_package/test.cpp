@@ -1,4 +1,4 @@
-#include <boost/intrusive/bstree_algorithms.hpp>
+#include <boost/intrusive/intrusive_fwd.hpp>
 
 int main()
 {

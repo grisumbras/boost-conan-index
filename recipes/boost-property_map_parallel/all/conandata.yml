@@ -651,7 +651,7 @@ sources:
       ref: boost-multi_index/1.92.0-a.d+26.09.17.19.11
     - header: true
       public: true
-      ref: boost-optional/1.92.0-a.d+26.07.17.00.19
+      ref: boost-optional/1.92.0-a.d+26.12.15.00.18
     - header: true
       public: true
       ref: boost-property_map/1.92.0-a.d+26.09.25.09.16
@@ -705,7 +705,7 @@ sources:
       ref: boost-serialization/1.92.0-a.m+26.11.24.17.10
     - header: true
       public: true
-      ref: boost-smart_ptr/1.92.0-a.m+26.01.23.02.21
+      ref: boost-smart_ptr/1.92.0-a.m+26.12.12.16.46
     - header: true
       public: true
       ref: boost-type_traits/1.92.0-a.m+26.01.23.18.36

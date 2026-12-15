@@ -104,6 +104,21 @@ sources:
       kind: header-library
       name: boost_int128
     url: https://github.com/boostorg/int128.git
+  1.92.0-a.d+26.12.14.14.13:
+    commit: 7ef3339072b1fa554be6e4d8f519281fec9a737c
+    cxxstd: '14'
+    dependencies:
+    - header: false
+      public: true
+      ref: boost-charconv/1.92.0-a.d+26.12.05.10.40
+    - header: true
+      public: true
+      ref: boost-core/1.92.0-a.d+26.12.07.18.27
+    targets:
+    - dependencies: []
+      kind: header-library
+      name: boost_int128
+    url: https://github.com/boostorg/int128.git
   1.92.0-a.m+26.11.03.09.05:
     commit: 9f685a03f9113848a19194e0ddc9847db001a942
     cxxstd: '14'
@@ -114,6 +129,21 @@ sources:
     - header: true
       public: true
       ref: boost-core/1.92.0-a.m+26.11.25.02.15
+    targets:
+    - dependencies: []
+      kind: header-library
+      name: boost_int128
+    url: https://github.com/boostorg/int128.git
+  1.92.0-a.m+26.12.14.08.45:
+    commit: 7f968d325ad8e8143a15d46f79bed5d3ae0988bc
+    cxxstd: '14'
+    dependencies:
+    - header: false
+      public: true
+      ref: boost-charconv/1.92.0-a.m+26.10.26.16.35
+    - header: true
+      public: true
+      ref: boost-core/1.92.0-a.m+26.12.07.18.27
     targets:
     - dependencies: []
       kind: header-library

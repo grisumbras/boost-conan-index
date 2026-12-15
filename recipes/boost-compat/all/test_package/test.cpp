@@ -1,4 +1,4 @@
-#include <boost/compat/to_array.hpp>
+#include <boost/compat/mem_fn.hpp>
 
 int main()
 {

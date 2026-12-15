@@ -1867,7 +1867,7 @@ sources:
       ref: boost-config/1.92.0-a.d+26.12.13.21.02
     - header: true
       public: true
-      ref: boost-container/1.92.0-a.d+26.12.13.23.03
+      ref: boost-container/1.92.0-a.d+26.12.15.00.06
     - header: false
       public: true
       ref: boost-context/1.92.0-a.d+26.11.26.17.19
@@ -1879,10 +1879,10 @@ sources:
       ref: boost-endian/1.92.0-a.d+26.01.23.05.36
     - header: true
       public: true
-      ref: boost-intrusive/1.92.0-a.d+26.12.13.23.52
+      ref: boost-intrusive/1.92.0-a.d+26.12.14.23.04
     - header: true
       public: true
-      ref: boost-mp11/1.92.0-a.d+26.12.09.16.05
+      ref: boost-mp11/1.92.0-a.d+26.12.14.04.52
     - header: true
       public: true
       ref: boost-preprocessor/1.92.0-a.d+25.06.09.02.52
@@ -2080,7 +2080,7 @@ sources:
       ref: boost-context/1.92.0-a.m+26.11.26.17.19
     - header: true
       public: true
-      ref: boost-core/1.92.0-a.m+26.11.25.02.15
+      ref: boost-core/1.92.0-a.m+26.12.07.18.27
     - header: true
       public: true
       ref: boost-endian/1.92.0-a.m+26.01.23.05.36
@@ -2089,19 +2089,19 @@ sources:
       ref: boost-intrusive/1.92.0-a.m+26.11.11.08.13
     - header: true
       public: true
-      ref: boost-mp11/1.92.0-a.m+26.08.15.00.22
+      ref: boost-mp11/1.92.0-a.m+26.12.14.04.52
     - header: true
       public: true
       ref: boost-preprocessor/1.92.0-a.m+25.06.09.02.52
     - header: true
       public: true
-      ref: boost-smart_ptr/1.92.0-a.m+26.01.23.02.21
+      ref: boost-smart_ptr/1.92.0-a.m+26.12.12.16.46
     - header: true
       public: true
       ref: boost-static_string/1.92.0-a.m+26.04.24.07.02
     - header: true
       public: true
-      ref: boost-system/1.92.0-a.m+26.10.22.16.04
+      ref: boost-system/1.92.0-a.m+26.12.10.22.20
     - header: true
       public: true
       ref: boost-throw_exception/1.92.0-a.m+26.01.24.21.38

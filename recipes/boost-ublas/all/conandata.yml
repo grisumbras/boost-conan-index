@@ -774,7 +774,7 @@ sources:
       ref: boost-config/1.92.0-a.m+26.12.13.21.02
     - header: true
       public: true
-      ref: boost-core/1.92.0-a.m+26.11.25.02.15
+      ref: boost-core/1.92.0-a.m+26.12.07.18.27
     - header: true
       public: true
       ref: boost-interval/1.92.0-a.m+26.11.21.16.47
@@ -792,7 +792,7 @@ sources:
       ref: boost-serialization/1.92.0-a.m+26.11.24.17.10
     - header: true
       public: true
-      ref: boost-smart_ptr/1.92.0-a.m+26.01.23.02.21
+      ref: boost-smart_ptr/1.92.0-a.m+26.12.12.16.46
     - header: true
       public: true
       ref: boost-type_traits/1.92.0-a.m+26.01.23.18.36

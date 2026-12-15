@@ -706,7 +706,7 @@ sources:
       ref: boost-config/1.92.0-a.m+26.12.13.21.02
     - header: true
       public: true
-      ref: boost-core/1.92.0-a.m+26.11.25.02.15
+      ref: boost-core/1.92.0-a.m+26.12.07.18.27
     - header: true
       public: true
       ref: boost-iterator/1.92.0-a.m+26.10.03.00.17
@@ -718,7 +718,7 @@ sources:
       ref: boost-range/1.92.0-a.m+26.02.19.10.17
     - header: true
       public: true
-      ref: boost-smart_ptr/1.92.0-a.m+26.01.23.02.21
+      ref: boost-smart_ptr/1.92.0-a.m+26.12.12.16.46
     - header: true
       public: true
       ref: boost-type_traits/1.92.0-a.m+26.01.23.18.36

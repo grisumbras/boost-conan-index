@@ -1347,7 +1347,7 @@ sources:
       ref: boost-beast/1.92.0-a.d+26.11.15.10.11
     - header: true
       public: true
-      ref: boost-container/1.92.0-a.d+26.12.13.23.03
+      ref: boost-container/1.92.0-a.d+26.12.15.00.06
     - header: true
       public: true
       ref: boost-core/1.92.0-a.d+26.12.07.18.27
@@ -1518,7 +1518,7 @@ sources:
       ref: boost-container/1.92.0-a.m+26.11.21.19.21
     - header: true
       public: true
-      ref: boost-core/1.92.0-a.m+26.11.25.02.15
+      ref: boost-core/1.92.0-a.m+26.12.07.18.27
     - header: true
       public: true
       ref: boost-endian/1.92.0-a.m+26.01.23.05.36
@@ -1530,10 +1530,10 @@ sources:
       ref: boost-range/1.92.0-a.m+26.02.19.10.17
     - header: true
       public: true
-      ref: boost-smart_ptr/1.92.0-a.m+26.01.23.02.21
+      ref: boost-smart_ptr/1.92.0-a.m+26.12.12.16.46
     - header: true
       public: true
-      ref: boost-system/1.92.0-a.m+26.10.22.16.04
+      ref: boost-system/1.92.0-a.m+26.12.10.22.20
     - header: true
       public: true
       ref: boost-type_traits/1.92.0-a.m+26.01.23.18.36

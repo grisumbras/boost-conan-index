@@ -1,4 +1,4 @@
-#include <boost/statechart/asynchronous_state_machine.hpp>
+#include <boost/statechart/in_state_reaction.hpp>
 
 int main()
 {

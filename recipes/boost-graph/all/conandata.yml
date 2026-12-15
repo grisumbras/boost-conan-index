@@ -3870,7 +3870,7 @@ sources:
       ref: boost-detail/1.92.0-a.d+26.10.03.00.15
     - header: true
       public: true
-      ref: boost-int128/1.92.0-a.d+26.12.10.01.46
+      ref: boost-int128/1.92.0-a.d+26.12.14.14.13
     - header: true
       public: true
       ref: boost-integer/1.92.0-a.d+26.11.06.16.16
@@ -3882,7 +3882,7 @@ sources:
       ref: boost-lexical_cast/1.92.0-a.d+26.09.18.10.30
     - header: true
       public: true
-      ref: boost-mp11/1.92.0-a.d+26.12.09.16.05
+      ref: boost-mp11/1.92.0-a.d+26.12.14.04.52
     - header: true
       public: true
       ref: boost-mpl/1.92.0-a.d+26.06.29.19.16
@@ -3891,7 +3891,7 @@ sources:
       ref: boost-multi_index/1.92.0-a.d+26.09.17.19.11
     - header: true
       public: true
-      ref: boost-optional/1.92.0-a.d+26.07.17.00.19
+      ref: boost-optional/1.92.0-a.d+26.12.15.00.18
     - header: true
       public: true
       ref: boost-parameter/1.92.0-a.d+26.10.03.00.20
@@ -4488,13 +4488,13 @@ sources:
       ref: boost-container_hash/1.92.0-a.m+26.11.23.09.56
     - header: true
       public: true
-      ref: boost-core/1.92.0-a.m+26.11.25.02.15
+      ref: boost-core/1.92.0-a.m+26.12.07.18.27
     - header: true
       public: true
       ref: boost-detail/1.92.0-a.m+26.10.03.00.15
     - header: true
       public: true
-      ref: boost-int128/1.92.0-a.m+26.11.03.09.05
+      ref: boost-int128/1.92.0-a.m+26.12.14.08.45
     - header: true
       public: true
       ref: boost-integer/1.92.0-a.m+26.11.06.16.16
@@ -4506,7 +4506,7 @@ sources:
       ref: boost-lexical_cast/1.92.0-a.m+26.09.18.10.30
     - header: true
       public: true
-      ref: boost-mp11/1.92.0-a.m+26.08.15.00.22
+      ref: boost-mp11/1.92.0-a.m+26.12.14.04.52
     - header: true
       public: true
       ref: boost-mpl/1.92.0-a.m+26.06.29.19.16

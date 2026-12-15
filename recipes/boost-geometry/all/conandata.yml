@@ -3405,7 +3405,7 @@ sources:
       ref: boost-config/1.92.0-a.d+26.12.13.21.02
     - header: true
       public: true
-      ref: boost-container/1.92.0-a.d+26.12.13.23.03
+      ref: boost-container/1.92.0-a.d+26.12.15.00.06
     - header: true
       public: true
       ref: boost-core/1.92.0-a.d+26.12.07.18.27
@@ -3429,7 +3429,7 @@ sources:
       ref: boost-lexical_cast/1.92.0-a.d+26.09.18.10.30
     - header: false
       public: true
-      ref: boost-math/1.92.0-a.d+26.12.13.19.24
+      ref: boost-math/1.92.0-a.d+26.12.14.08.42
     - header: true
       public: true
       ref: boost-mpl/1.92.0-a.d+26.06.29.19.16
@@ -3792,7 +3792,7 @@ sources:
       ref: boost-container/1.92.0-a.m+26.11.21.19.21
     - header: true
       public: true
-      ref: boost-core/1.92.0-a.m+26.11.25.02.15
+      ref: boost-core/1.92.0-a.m+26.12.07.18.27
     - header: true
       public: true
       ref: boost-function_types/1.92.0-a.m+26.01.19.12.23
@@ -3810,7 +3810,7 @@ sources:
       ref: boost-lexical_cast/1.92.0-a.m+26.09.18.10.30
     - header: false
       public: true
-      ref: boost-math/1.92.0-a.m+26.11.28.13.58
+      ref: boost-math/1.92.0-a.m+26.12.14.08.42
     - header: true
       public: true
       ref: boost-mpl/1.92.0-a.m+26.06.29.19.16

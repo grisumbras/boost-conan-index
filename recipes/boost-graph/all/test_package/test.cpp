@@ -1,4 +1,4 @@
-#include <boost/graph/bron_kerbosch_all_cliques.hpp>
+#include <boost/graph/topology.hpp>
 
 int main()
 {

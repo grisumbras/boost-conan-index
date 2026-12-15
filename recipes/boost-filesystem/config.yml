@@ -71,6 +71,8 @@ versions:
     folder: all
   1.92.0-a.d+26.12.12.05.40:
     folder: all
+  1.92.0-a.d+26.12.14.20.10:
+    folder: all
   1.92.0-a.m+26.04.20.00.13:
     folder: all
   1.92.0-a.m+26.05.31.18.08:
@@ -82,6 +84,8 @@ versions:
   1.92.0-a.m+26.10.20.22.35:
     folder: all
   1.92.0-a.m+26.12.12.05.40:
+    folder: all
+  1.92.0-a.m+26.12.14.20.10:
     folder: all
   1.92.0-b.1:
     folder: all

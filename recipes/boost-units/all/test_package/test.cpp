@@ -1,4 +1,4 @@
-#include <boost/units/is_dimension_list.hpp>
+#include <boost/units/dimensionless_quantity.hpp>
 
 int main()
 {

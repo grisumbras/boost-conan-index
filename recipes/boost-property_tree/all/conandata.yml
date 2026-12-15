@@ -693,7 +693,7 @@ sources:
       ref: boost-multi_index/1.92.0-a.d+26.09.17.19.11
     - header: true
       public: true
-      ref: boost-optional/1.92.0-a.d+26.07.17.00.19
+      ref: boost-optional/1.92.0-a.d+26.12.15.00.18
     - header: true
       public: true
       ref: boost-range/1.92.0-a.d+26.02.19.10.17
@@ -729,7 +729,7 @@ sources:
       ref: boost-config/1.92.0-a.m+26.12.13.21.02
     - header: true
       public: true
-      ref: boost-core/1.92.0-a.m+26.11.25.02.15
+      ref: boost-core/1.92.0-a.m+26.12.07.18.27
     - header: true
       public: true
       ref: boost-iterator/1.92.0-a.m+26.10.03.00.17

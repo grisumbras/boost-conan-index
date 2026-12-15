@@ -709,7 +709,7 @@ sources:
       ref: boost-core/1.92.0-a.d+26.12.07.18.27
     - header: true
       public: true
-      ref: boost-intrusive/1.92.0-a.d+26.12.13.23.52
+      ref: boost-intrusive/1.92.0-a.d+26.12.14.23.04
     - header: true
       public: true
       ref: boost-predef/1.92.0-a.d+26.10.27.08.43
@@ -721,7 +721,7 @@ sources:
       ref: boost-algorithm/1.92.0-a.d+26.11.03.21.59
     - header: false
       public: false
-      ref: boost-filesystem/1.92.0-a.d+26.12.12.05.40
+      ref: boost-filesystem/1.92.0-a.d+26.12.14.20.10
     - header: true
       public: false
       ref: boost-format/1.92.0-a.d+25.06.26.19.58
@@ -921,7 +921,7 @@ sources:
       ref: boost-context/1.92.0-a.m+26.11.26.17.19
     - header: true
       public: true
-      ref: boost-core/1.92.0-a.m+26.11.25.02.15
+      ref: boost-core/1.92.0-a.m+26.12.07.18.27
     - header: true
       public: true
       ref: boost-intrusive/1.92.0-a.m+26.11.11.08.13
@@ -930,13 +930,13 @@ sources:
       ref: boost-predef/1.92.0-a.m+26.10.27.08.43
     - header: true
       public: true
-      ref: boost-smart_ptr/1.92.0-a.m+26.01.23.02.21
+      ref: boost-smart_ptr/1.92.0-a.m+26.12.12.16.46
     - header: true
       public: false
       ref: boost-algorithm/1.92.0-a.m+26.11.04.17.12
     - header: false
       public: false
-      ref: boost-filesystem/1.92.0-a.m+26.12.12.05.40
+      ref: boost-filesystem/1.92.0-a.m+26.12.14.20.10
     - header: true
       public: false
       ref: boost-format/1.92.0-a.m+25.01.02.11.49

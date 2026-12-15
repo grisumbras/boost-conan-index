@@ -1239,13 +1239,13 @@ sources:
       ref: boost-core/1.92.0-a.d+26.12.07.18.27
     - header: false
       public: true
-      ref: boost-filesystem/1.92.0-a.d+26.12.12.05.40
+      ref: boost-filesystem/1.92.0-a.d+26.12.14.20.10
     - header: true
       public: true
       ref: boost-integer/1.92.0-a.d+26.11.06.16.16
     - header: true
       public: true
-      ref: boost-mp11/1.92.0-a.d+26.12.09.16.05
+      ref: boost-mp11/1.92.0-a.d+26.12.14.04.52
     - header: true
       public: true
       ref: boost-preprocessor/1.92.0-a.d+25.06.09.02.52
@@ -1326,16 +1326,16 @@ sources:
       ref: boost-container_hash/1.92.0-a.m+26.11.23.09.56
     - header: true
       public: true
-      ref: boost-core/1.92.0-a.m+26.11.25.02.15
+      ref: boost-core/1.92.0-a.m+26.12.07.18.27
     - header: false
       public: true
-      ref: boost-filesystem/1.92.0-a.m+26.12.12.05.40
+      ref: boost-filesystem/1.92.0-a.m+26.12.14.20.10
     - header: true
       public: true
       ref: boost-integer/1.92.0-a.m+26.11.06.16.16
     - header: true
       public: true
-      ref: boost-mp11/1.92.0-a.m+26.08.15.00.22
+      ref: boost-mp11/1.92.0-a.m+26.12.14.04.52
     - header: true
       public: true
       ref: boost-preprocessor/1.92.0-a.m+25.06.09.02.52

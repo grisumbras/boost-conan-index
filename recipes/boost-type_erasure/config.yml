@@ -25,7 +25,11 @@ versions:
     folder: all
   1.92.0-a.d+26.12.13.03.16:
     folder: all
+  1.92.0-a.d+26.12.14.21.32:
+    folder: all
   1.92.0-a.m+25.05.04.19.28:
+    folder: all
+  1.92.0-a.m+26.12.13.03.16:
     folder: all
   1.92.0-b.1:
     folder: all

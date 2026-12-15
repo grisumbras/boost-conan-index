@@ -921,6 +921,24 @@ sources:
       kind: header-library
       name: boost_intrusive
     url: https://github.com/boostorg/intrusive.git
+  1.92.0-a.d+26.12.14.23.04:
+    commit: 65af05be85bbcb4c3838d0f11c483072a09dc8e8
+    cxxstd: '03'
+    dependencies:
+    - header: true
+      public: true
+      ref: boost-assert/1.92.0-a.d+26.11.01.12.36
+    - header: true
+      public: true
+      ref: boost-config/1.92.0-a.d+26.12.13.21.02
+    - header: true
+      public: true
+      ref: boost-move/1.92.0-a.d+26.12.13.17.40
+    targets:
+    - dependencies: []
+      kind: header-library
+      name: boost_intrusive
+    url: https://github.com/boostorg/intrusive.git
   1.92.0-a.m+26.02.27.00.16:
     commit: 1b4af0df680654d8abd1d48066f493b06238a36d
     cxxstd: '03'

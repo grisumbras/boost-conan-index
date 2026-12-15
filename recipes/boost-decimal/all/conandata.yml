@@ -533,6 +533,15 @@ sources:
       kind: header-library
       name: boost_decimal
     url: https://github.com/boostorg/decimal.git
+  1.92.0-a.d+26.12.14.08.44:
+    commit: ce609b28afdabc4c4202b62448641ed6a801dafb
+    cxxstd: '14'
+    dependencies: []
+    targets:
+    - dependencies: []
+      kind: header-library
+      name: boost_decimal
+    url: https://github.com/boostorg/decimal.git
   1.92.0-a.m+26.04.23.13.31:
     commit: b1669221ff4a0e5bf45147c8e15a15f7438e1e39
     cxxstd: '14'
@@ -562,6 +571,15 @@ sources:
     url: https://github.com/boostorg/decimal.git
   1.92.0-a.m+26.11.15.16.07:
     commit: 1f199e53cf1a60d4153ff38932f5ecea17c2f376
+    cxxstd: '14'
+    dependencies: []
+    targets:
+    - dependencies: []
+      kind: header-library
+      name: boost_decimal
+    url: https://github.com/boostorg/decimal.git
+  1.92.0-a.m+26.12.14.08.44:
+    commit: 4f95b7e0dd3e5865e45b86ceec584f6391ec40e0
     cxxstd: '14'
     dependencies: []
     targets:

@@ -615,10 +615,10 @@ sources:
       ref: boost-core/1.92.0-a.d+26.12.07.18.27
     - header: false
       public: true
-      ref: boost-math/1.92.0-a.d+26.12.13.19.24
+      ref: boost-math/1.92.0-a.d+26.12.14.08.42
     - header: true
       public: true
-      ref: boost-mp11/1.92.0-a.d+26.12.09.16.05
+      ref: boost-mp11/1.92.0-a.d+26.12.14.04.52
     - header: false
       public: true
       ref: boost-serialization/1.92.0-a.d+26.12.07.18.54
@@ -672,13 +672,13 @@ sources:
       ref: boost-config/1.92.0-a.m+26.12.13.21.02
     - header: true
       public: true
-      ref: boost-core/1.92.0-a.m+26.11.25.02.15
+      ref: boost-core/1.92.0-a.m+26.12.07.18.27
     - header: false
       public: true
-      ref: boost-math/1.92.0-a.m+26.11.28.13.58
+      ref: boost-math/1.92.0-a.m+26.12.14.08.42
     - header: true
       public: true
-      ref: boost-mp11/1.92.0-a.m+26.08.15.00.22
+      ref: boost-mp11/1.92.0-a.m+26.12.14.04.52
     - header: false
       public: true
       ref: boost-serialization/1.92.0-a.m+26.11.24.17.10
