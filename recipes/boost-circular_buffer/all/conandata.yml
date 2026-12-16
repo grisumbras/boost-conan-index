@@ -672,6 +672,36 @@ sources:
       kind: header-library
       name: boost_circular_buffer
     url: https://github.com/boostorg/circular_buffer.git
+  1.92.0-a.m+26.12.15.19.36:
+    commit: 6b36a49b8dd625c77501e71f20bc1bc1189a917d
+    cxxstd: '03'
+    dependencies:
+    - header: true
+      public: true
+      ref: boost-assert/1.92.0-a.m+26.11.01.12.36
+    - header: true
+      public: true
+      ref: boost-concept_check/1.92.0-a.m+26.01.22.22.44
+    - header: true
+      public: true
+      ref: boost-config/1.92.0-a.m+26.12.13.21.02
+    - header: true
+      public: true
+      ref: boost-core/1.92.0-a.m+26.12.07.18.27
+    - header: true
+      public: true
+      ref: boost-move/1.92.0-a.m+26.11.19.23.16
+    - header: true
+      public: true
+      ref: boost-throw_exception/1.92.0-a.m+26.01.24.21.38
+    - header: true
+      public: true
+      ref: boost-type_traits/1.92.0-a.m+26.01.23.18.36
+    targets:
+    - dependencies: []
+      kind: header-library
+      name: boost_circular_buffer
+    url: https://github.com/boostorg/circular_buffer.git
   1.92.0-b.1:
     commit: 5d8bebb7614157768d49372618ebbe3049375820
     cxxstd: '03'

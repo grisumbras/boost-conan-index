@@ -2120,7 +2120,7 @@ sources:
       ref: boost-smart_ptr/1.92.0-a.m+26.12.12.16.46
     - header: false
       public: true
-      ref: boost-type_erasure/1.92.0-a.m+26.12.13.03.16
+      ref: boost-type_erasure/1.92.0-a.m+26.12.14.21.32
     targets:
     - dependencies: []
       kind: header-library

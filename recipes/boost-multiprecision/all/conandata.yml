@@ -924,7 +924,7 @@ sources:
       ref: boost-lexical_cast/1.92.0-a.d+26.09.18.10.30
     - header: false
       public: true
-      ref: boost-math/1.92.0-a.d+26.12.14.08.42
+      ref: boost-math/1.92.0-a.d+26.12.15.09.29
     - header: true
       public: true
       ref: boost-predef/1.92.0-a.d+26.10.27.08.43

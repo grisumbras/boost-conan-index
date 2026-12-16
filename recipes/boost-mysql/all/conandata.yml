@@ -2210,7 +2210,7 @@ sources:
       ref: boost-charconv/1.92.0-a.m+26.10.26.16.35
     - header: true
       public: true
-      ref: boost-compat/1.92.0-a.m+26.01.24.12.40
+      ref: boost-compat/1.92.0-a.m+26.12.13.21.28
     - header: true
       public: true
       ref: boost-config/1.92.0-a.m+26.12.13.21.02
@@ -2246,7 +2246,7 @@ sources:
       ref: boost-throw_exception/1.92.0-a.m+26.01.24.21.38
     - header: true
       public: true
-      ref: boost-variant2/1.92.0-a.m+26.07.24.20.44
+      ref: boost-variant2/1.92.0-a.m+26.12.05.18.56
     - header: false
       public: true
       ref: openssl/[*]

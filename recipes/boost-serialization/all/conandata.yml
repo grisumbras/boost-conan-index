@@ -2491,7 +2491,7 @@ sources:
       ref: boost-variant/1.92.0-a.m+26.08.31.19.05
     - header: true
       public: true
-      ref: boost-variant2/1.92.0-a.m+26.07.24.20.44
+      ref: boost-variant2/1.92.0-a.m+26.12.05.18.56
     - header: true
       public: false
       ref: boost-function/1.92.0-a.m+26.01.23.05.06

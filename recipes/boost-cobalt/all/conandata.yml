@@ -2068,7 +2068,7 @@ sources:
       ref: boost-callable_traits/1.92.0-a.m+26.05.07.18.18
     - header: true
       public: true
-      ref: boost-circular_buffer/1.92.0-a.m+26.02.03.14.37
+      ref: boost-circular_buffer/1.92.0-a.m+26.12.15.19.36
     - header: true
       public: true
       ref: boost-config/1.92.0-a.m+26.12.13.21.02
@@ -2107,7 +2107,7 @@ sources:
       ref: boost-throw_exception/1.92.0-a.m+26.01.24.21.38
     - header: true
       public: true
-      ref: boost-variant2/1.92.0-a.m+26.07.24.20.44
+      ref: boost-variant2/1.92.0-a.m+26.12.05.18.56
     - header: false
       public: true
       ref: openssl/[*]

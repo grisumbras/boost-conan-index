@@ -4485,7 +4485,7 @@ sources:
       ref: boost-bind/1.92.0-a.m+26.01.03.18.00
     - header: true
       public: true
-      ref: boost-circular_buffer/1.92.0-a.m+26.02.03.14.37
+      ref: boost-circular_buffer/1.92.0-a.m+26.12.15.19.36
     - header: true
       public: true
       ref: boost-config/1.92.0-a.m+26.12.13.21.02
