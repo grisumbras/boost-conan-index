@@ -1568,7 +1568,7 @@ sources:
       ref: boost-utility/1.92.0-a.d+26.10.15.23.22
     - header: false
       public: false
-      ref: boost-graph/1.92.0-a.d+26.11.02.14.51
+      ref: boost-graph/1.92.0-a.d+26.12.16.20.24
     - header: true
       public: false
       ref: boost-integer/1.92.0-a.d+26.11.06.16.16

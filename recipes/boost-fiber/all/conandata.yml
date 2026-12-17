@@ -703,13 +703,13 @@ sources:
       ref: boost-config/1.92.0-a.d+26.12.13.21.02
     - header: false
       public: true
-      ref: boost-context/1.92.0-a.d+26.11.26.17.19
+      ref: boost-context/1.92.0-a.d+26.12.16.15.34
     - header: true
       public: true
       ref: boost-core/1.92.0-a.d+26.12.07.18.27
     - header: true
       public: true
-      ref: boost-intrusive/1.92.0-a.d+26.12.14.23.04
+      ref: boost-intrusive/1.92.0-a.d+26.12.15.23.32
     - header: true
       public: true
       ref: boost-predef/1.92.0-a.d+26.10.27.08.43

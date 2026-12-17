@@ -1,4 +1,4 @@
-#include <boost/compat/shared_mutex.hpp>
+#include <boost/compat/invoke.hpp>
 
 int main()
 {

@@ -1,4 +1,4 @@
-#include <boost/intrusive/intrusive_fwd.hpp>
+#include <boost/intrusive/circular_list_algorithms.hpp>
 
 int main()
 {

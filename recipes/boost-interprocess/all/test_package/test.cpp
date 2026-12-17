@@ -1,4 +1,4 @@
-#include <boost/interprocess/managed_shared_memory.hpp>
+#include <boost/interprocess/creation_tags.hpp>
 
 int main()
 {

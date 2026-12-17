@@ -1,4 +1,4 @@
-#include <boost/graph/topology.hpp>
+#include <boost/graph/graph_mutability_traits.hpp>
 
 int main()
 {

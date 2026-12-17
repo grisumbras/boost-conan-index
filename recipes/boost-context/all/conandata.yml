@@ -693,6 +693,36 @@ sources:
       kind: library
       name: boost_context
     url: https://github.com/boostorg/context.git
+  1.92.0-a.d+26.12.16.15.34:
+    commit: 734c261b186556738b840070597634f59d0fc879
+    cxxstd: '11'
+    dependencies:
+    - header: true
+      public: true
+      ref: boost-assert/1.92.0-a.d+26.11.01.12.36
+    - header: true
+      public: true
+      ref: boost-config/1.92.0-a.d+26.12.13.21.02
+    - header: true
+      public: true
+      ref: boost-core/1.92.0-a.d+26.12.07.18.27
+    - header: true
+      public: true
+      ref: boost-mp11/1.92.0-a.d+26.12.14.04.52
+    - header: true
+      public: true
+      ref: boost-pool/1.92.0-a.d+26.04.23.15.37
+    - header: true
+      public: true
+      ref: boost-predef/1.92.0-a.d+26.10.27.08.43
+    - header: true
+      public: true
+      ref: boost-smart_ptr/1.92.0-a.d+26.12.12.16.46
+    targets:
+    - dependencies: []
+      kind: library
+      name: boost_context
+    url: https://github.com/boostorg/context.git
   1.92.0-a.m+26.03.10.06.37:
     commit: 456f4b1492c81147c9e639ddf411fdd6318f1a5c
     cxxstd: '11'

@@ -1,4 +1,4 @@
-#include <boost/multiprecision/integer.hpp>
+#include <boost/multiprecision/complex_adaptor.hpp>
 
 int main()
 {

@@ -1,4 +1,4 @@
-#include <boost/icl/interval_set.hpp>
+#include <boost/icl/iterator.hpp>
 
 int main()
 {
