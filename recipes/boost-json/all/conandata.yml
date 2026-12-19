@@ -1803,6 +1803,48 @@ sources:
       kind: library
       name: boost_json
     url: https://github.com/boostorg/json.git
+  1.92.0-a.d+26.12.17.19.24:
+    commit: 235f5249345b0621a19dda8ad4b029e14b531c0e
+    cxxstd: '11'
+    dependencies:
+    - header: true
+      public: true
+      ref: boost-assert/1.92.0-a.d+26.11.01.12.36
+    - header: false
+      public: true
+      ref: boost-charconv/1.92.0-a.d+26.12.17.16.49
+    - header: true
+      public: true
+      ref: boost-config/1.92.0-a.d+26.12.13.21.02
+    - header: true
+      public: true
+      ref: boost-container/1.92.0-a.d+26.12.17.00.24
+    - header: true
+      public: true
+      ref: boost-container_hash/1.92.0-a.d+26.11.23.09.56
+    - header: true
+      public: true
+      ref: boost-core/1.92.0-a.d+26.12.07.18.27
+    - header: true
+      public: true
+      ref: boost-describe/1.92.0-a.d+26.10.26.18.26
+    - header: true
+      public: true
+      ref: boost-endian/1.92.0-a.d+26.01.23.05.36
+    - header: true
+      public: true
+      ref: boost-mp11/1.92.0-a.d+26.12.14.04.52
+    - header: true
+      public: true
+      ref: boost-system/1.92.0-a.d+26.12.10.22.20
+    - header: true
+      public: true
+      ref: boost-throw_exception/1.92.0-a.d+26.01.24.21.38
+    targets:
+    - dependencies: []
+      kind: library
+      name: boost_json
+    url: https://github.com/boostorg/json.git
   1.92.0-a.m+26.03.16.17.21:
     commit: 70efd4b032b7f3e718bb4ca4ae144c3171b21568
     cxxstd: '11'

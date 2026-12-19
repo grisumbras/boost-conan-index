@@ -1882,6 +1882,33 @@ sources:
       kind: header-library
       name: boost_interprocess
     url: https://github.com/boostorg/interprocess.git
+  1.92.0-a.d+26.12.17.00.18:
+    commit: f3d23af2afe7afa75d8da27d7a6931422aff1587
+    cxxstd: '03'
+    dependencies:
+    - header: true
+      public: true
+      ref: boost-assert/1.92.0-a.d+26.11.01.12.36
+    - header: true
+      public: true
+      ref: boost-config/1.92.0-a.d+26.12.13.21.02
+    - header: true
+      public: true
+      ref: boost-container/1.92.0-a.d+26.12.17.00.24
+    - header: true
+      public: true
+      ref: boost-intrusive/1.92.0-a.d+26.12.17.01.26
+    - header: true
+      public: true
+      ref: boost-move/1.92.0-a.d+26.12.13.17.40
+    - header: true
+      public: true
+      ref: boost-winapi/1.92.0-a.d+25.08.25.19.08
+    targets:
+    - dependencies: []
+      kind: header-library
+      name: boost_interprocess
+    url: https://github.com/boostorg/interprocess.git
   1.92.0-a.m+26.02.27.01.09:
     commit: 87d8c1059e513621cd4da71567ec127ff5ea38a0
     cxxstd: '03'

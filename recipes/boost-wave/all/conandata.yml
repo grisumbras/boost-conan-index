@@ -1068,7 +1068,7 @@ sources:
       ref: boost-core/1.92.0-a.d+26.12.07.18.27
     - header: false
       public: true
-      ref: boost-filesystem/1.92.0-a.d+26.12.14.20.10
+      ref: boost-filesystem/1.92.0-a.d+26.12.18.16.14
     - header: true
       public: true
       ref: boost-format/1.92.0-a.d+25.06.26.19.58
@@ -1083,7 +1083,7 @@ sources:
       ref: boost-mpl/1.92.0-a.d+26.06.29.19.16
     - header: true
       public: true
-      ref: boost-multi_index/1.92.0-a.d+26.09.17.19.11
+      ref: boost-multi_index/1.92.0-a.d+26.12.19.10.37
     - header: true
       public: true
       ref: boost-optional/1.92.0-a.d+26.12.15.00.18
@@ -1095,7 +1095,7 @@ sources:
       ref: boost-preprocessor/1.92.0-a.d+25.06.09.02.52
     - header: false
       public: true
-      ref: boost-serialization/1.92.0-a.d+26.12.07.18.54
+      ref: boost-serialization/1.92.0-a.d+26.12.17.15.38
     - header: true
       public: true
       ref: boost-smart_ptr/1.92.0-a.d+26.12.12.16.46
@@ -1323,7 +1323,7 @@ sources:
       ref: boost-core/1.92.0-a.m+26.12.07.18.27
     - header: false
       public: true
-      ref: boost-filesystem/1.92.0-a.m+26.12.14.20.10
+      ref: boost-filesystem/1.92.0-a.m+26.12.18.16.14
     - header: true
       public: true
       ref: boost-format/1.92.0-a.m+25.01.02.11.49
@@ -1350,7 +1350,7 @@ sources:
       ref: boost-preprocessor/1.92.0-a.m+25.06.09.02.52
     - header: false
       public: true
-      ref: boost-serialization/1.92.0-a.m+26.11.24.17.10
+      ref: boost-serialization/1.92.0-a.m+26.12.17.15.38
     - header: true
       public: true
       ref: boost-smart_ptr/1.92.0-a.m+26.12.12.16.46

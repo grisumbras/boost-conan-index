@@ -1329,7 +1329,7 @@ sources:
       ref: boost-dynamic_bitset/1.92.0-a.d+26.12.03.17.08
     - header: false
       public: true
-      ref: boost-filesystem/1.92.0-a.d+26.12.14.20.10
+      ref: boost-filesystem/1.92.0-a.d+26.12.18.16.14
     - header: true
       public: true
       ref: boost-foreach/1.92.0-a.d+25.05.02.19.11
@@ -1338,7 +1338,7 @@ sources:
       ref: boost-function/1.92.0-a.d+26.01.23.05.06
     - header: false
       public: true
-      ref: boost-graph/1.92.0-a.d+26.12.16.20.24
+      ref: boost-graph/1.92.0-a.d+26.12.17.17.55
     - header: true
       public: true
       ref: boost-iterator/1.92.0-a.d+26.10.03.00.17
@@ -1365,7 +1365,7 @@ sources:
       ref: boost-random/1.92.0-a.d+26.12.03.14.46
     - header: false
       public: true
-      ref: boost-serialization/1.92.0-a.d+26.12.07.18.54
+      ref: boost-serialization/1.92.0-a.d+26.12.17.15.38
     - header: true
       public: true
       ref: boost-smart_ptr/1.92.0-a.d+26.12.12.16.46
@@ -1497,7 +1497,7 @@ sources:
       ref: boost-dynamic_bitset/1.92.0-a.m+26.10.14.12.40
     - header: false
       public: true
-      ref: boost-filesystem/1.92.0-a.m+26.12.14.20.10
+      ref: boost-filesystem/1.92.0-a.m+26.12.18.16.14
     - header: true
       public: true
       ref: boost-foreach/1.92.0-a.m+25.05.02.19.11
@@ -1533,7 +1533,7 @@ sources:
       ref: boost-random/1.92.0-a.m+26.10.29.07.55
     - header: false
       public: true
-      ref: boost-serialization/1.92.0-a.m+26.11.24.17.10
+      ref: boost-serialization/1.92.0-a.m+26.12.17.15.38
     - header: true
       public: true
       ref: boost-smart_ptr/1.92.0-a.m+26.12.12.16.46

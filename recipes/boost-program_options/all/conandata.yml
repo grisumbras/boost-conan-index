@@ -951,6 +951,51 @@ sources:
       kind: library
       name: boost_program_options
     url: https://github.com/boostorg/program_options.git
+  1.92.0-a.d+26.12.18.10.38:
+    commit: 237118d52d75c3c48fe9c9e5eb913c421c3e55da
+    cxxstd: '11'
+    dependencies:
+    - header: true
+      public: true
+      ref: boost-any/1.92.0-a.d+26.10.15.08.35
+    - header: true
+      public: true
+      ref: boost-config/1.92.0-a.d+26.12.13.21.02
+    - header: true
+      public: true
+      ref: boost-core/1.92.0-a.d+26.12.07.18.27
+    - header: true
+      public: true
+      ref: boost-detail/1.92.0-a.d+26.10.03.00.15
+    - header: true
+      public: true
+      ref: boost-function/1.92.0-a.d+26.01.23.05.06
+    - header: true
+      public: true
+      ref: boost-iterator/1.92.0-a.d+26.10.03.00.17
+    - header: true
+      public: true
+      ref: boost-lexical_cast/1.92.0-a.d+26.09.18.10.30
+    - header: true
+      public: true
+      ref: boost-smart_ptr/1.92.0-a.d+26.12.12.16.46
+    - header: true
+      public: true
+      ref: boost-throw_exception/1.92.0-a.d+26.01.24.21.38
+    - header: true
+      public: true
+      ref: boost-type_traits/1.92.0-a.d+26.01.23.18.36
+    - header: true
+      public: false
+      ref: boost-bind/1.92.0-a.d+26.01.03.18.00
+    - header: true
+      public: false
+      ref: boost-tokenizer/1.92.0-a.d+26.04.23.15.39
+    targets:
+    - dependencies: []
+      kind: library
+      name: boost_program_options
+    url: https://github.com/boostorg/program_options.git
   1.92.0-a.m+26.02.24.12.53:
     commit: 59ca47b4ef8f7c9b801081def931e339a97c00ee
     cxxstd: '11'
@@ -1001,6 +1046,51 @@ sources:
     url: https://github.com/boostorg/program_options.git
   1.92.0-a.m+26.04.26.22.02:
     commit: ae25c112b7032d288df90be95e10876ece30bee3
+    cxxstd: '11'
+    dependencies:
+    - header: true
+      public: true
+      ref: boost-any/1.92.0-a.m+26.10.15.08.35
+    - header: true
+      public: true
+      ref: boost-config/1.92.0-a.m+26.12.13.21.02
+    - header: true
+      public: true
+      ref: boost-core/1.92.0-a.m+26.12.07.18.27
+    - header: true
+      public: true
+      ref: boost-detail/1.92.0-a.m+26.10.03.00.15
+    - header: true
+      public: true
+      ref: boost-function/1.92.0-a.m+26.01.23.05.06
+    - header: true
+      public: true
+      ref: boost-iterator/1.92.0-a.m+26.10.03.00.17
+    - header: true
+      public: true
+      ref: boost-lexical_cast/1.92.0-a.m+26.09.18.10.30
+    - header: true
+      public: true
+      ref: boost-smart_ptr/1.92.0-a.m+26.12.12.16.46
+    - header: true
+      public: true
+      ref: boost-throw_exception/1.92.0-a.m+26.01.24.21.38
+    - header: true
+      public: true
+      ref: boost-type_traits/1.92.0-a.m+26.01.23.18.36
+    - header: true
+      public: false
+      ref: boost-bind/1.92.0-a.m+26.01.03.18.00
+    - header: true
+      public: false
+      ref: boost-tokenizer/1.92.0-a.m+26.04.23.15.39
+    targets:
+    - dependencies: []
+      kind: library
+      name: boost_program_options
+    url: https://github.com/boostorg/program_options.git
+  1.92.0-a.m+26.12.18.10.38:
+    commit: 237118d52d75c3c48fe9c9e5eb913c421c3e55da
     cxxstd: '11'
     dependencies:
     - header: true

@@ -1890,6 +1890,57 @@ sources:
       kind: library
       name: boost_filesystem
     url: https://github.com/boostorg/filesystem.git
+  1.92.0-a.d+26.12.18.16.14:
+    commit: 487833fb283de2ede550d550cc27fbadcb51c675
+    cxxstd: '11'
+    dependencies:
+    - header: true
+      public: true
+      ref: boost-assert/1.92.0-a.d+26.11.01.12.36
+    - header: true
+      public: true
+      ref: boost-config/1.92.0-a.d+26.12.13.21.02
+    - header: true
+      public: true
+      ref: boost-container_hash/1.92.0-a.d+26.11.23.09.56
+    - header: true
+      public: true
+      ref: boost-detail/1.92.0-a.d+26.10.03.00.15
+    - header: true
+      public: true
+      ref: boost-io/1.92.0-a.d+26.01.22.22.15
+    - header: true
+      public: true
+      ref: boost-iterator/1.92.0-a.d+26.10.03.00.17
+    - header: true
+      public: true
+      ref: boost-smart_ptr/1.92.0-a.d+26.12.12.16.46
+    - header: true
+      public: true
+      ref: boost-system/1.92.0-a.d+26.12.10.22.20
+    - header: true
+      public: true
+      ref: boost-type_traits/1.92.0-a.d+26.01.23.18.36
+    - header: false
+      public: false
+      ref: boost-atomic/1.92.0-a.d+26.10.03.00.12
+    - header: true
+      public: false
+      ref: boost-core/1.92.0-a.d+26.12.07.18.27
+    - header: true
+      public: false
+      ref: boost-predef/1.92.0-a.d+26.10.27.08.43
+    - header: true
+      public: false
+      ref: boost-scope/1.92.0-a.d+26.11.22.01.40
+    - header: true
+      public: false
+      ref: boost-winapi/1.92.0-a.d+25.08.25.19.08
+    targets:
+    - dependencies: []
+      kind: library
+      name: boost_filesystem
+    url: https://github.com/boostorg/filesystem.git
   1.92.0-a.m+26.04.20.00.13:
     commit: 4ea16ad23718c777cb89c11a4d1be79ee1510d82
     cxxstd: '11'
@@ -2198,6 +2249,57 @@ sources:
     url: https://github.com/boostorg/filesystem.git
   1.92.0-a.m+26.12.14.20.10:
     commit: d421be18d869baf72c19756ba611085867fcc5db
+    cxxstd: '11'
+    dependencies:
+    - header: true
+      public: true
+      ref: boost-assert/1.92.0-a.m+26.11.01.12.36
+    - header: true
+      public: true
+      ref: boost-config/1.92.0-a.m+26.12.13.21.02
+    - header: true
+      public: true
+      ref: boost-container_hash/1.92.0-a.m+26.11.23.09.56
+    - header: true
+      public: true
+      ref: boost-detail/1.92.0-a.m+26.10.03.00.15
+    - header: true
+      public: true
+      ref: boost-io/1.92.0-a.m+26.01.22.22.15
+    - header: true
+      public: true
+      ref: boost-iterator/1.92.0-a.m+26.10.03.00.17
+    - header: true
+      public: true
+      ref: boost-smart_ptr/1.92.0-a.m+26.12.12.16.46
+    - header: true
+      public: true
+      ref: boost-system/1.92.0-a.m+26.12.10.22.20
+    - header: true
+      public: true
+      ref: boost-type_traits/1.92.0-a.m+26.01.23.18.36
+    - header: false
+      public: false
+      ref: boost-atomic/1.92.0-a.m+26.10.03.00.12
+    - header: true
+      public: false
+      ref: boost-core/1.92.0-a.m+26.12.07.18.27
+    - header: true
+      public: false
+      ref: boost-predef/1.92.0-a.m+26.10.27.08.43
+    - header: true
+      public: false
+      ref: boost-scope/1.92.0-a.m+26.11.22.01.40
+    - header: true
+      public: false
+      ref: boost-winapi/1.92.0-a.m+25.08.25.19.08
+    targets:
+    - dependencies: []
+      kind: library
+      name: boost_filesystem
+    url: https://github.com/boostorg/filesystem.git
+  1.92.0-a.m+26.12.18.16.14:
+    commit: 487833fb283de2ede550d550cc27fbadcb51c675
     cxxstd: '11'
     dependencies:
     - header: true

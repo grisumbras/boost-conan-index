@@ -444,7 +444,7 @@ sources:
       ref: boost-config/1.92.0-a.d+26.12.13.21.02
     - header: false
       public: true
-      ref: boost-context/1.92.0-a.d+26.12.16.15.34
+      ref: boost-context/1.92.0-a.d+26.12.19.12.35
     - header: true
       public: true
       ref: boost-core/1.92.0-a.d+26.12.07.18.27

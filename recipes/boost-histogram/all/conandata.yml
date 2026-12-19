@@ -645,13 +645,13 @@ sources:
       ref: boost-core/1.92.0-a.d+26.12.07.18.27
     - header: false
       public: true
-      ref: boost-math/1.92.0-a.d+26.12.16.08.25
+      ref: boost-math/1.92.0-a.d+26.12.19.18.30
     - header: true
       public: true
       ref: boost-mp11/1.92.0-a.d+26.12.14.04.52
     - header: false
       public: true
-      ref: boost-serialization/1.92.0-a.d+26.12.07.18.54
+      ref: boost-serialization/1.92.0-a.d+26.12.17.15.38
     - header: true
       public: true
       ref: boost-throw_exception/1.92.0-a.d+26.01.24.21.38
@@ -711,7 +711,7 @@ sources:
       ref: boost-mp11/1.92.0-a.m+26.12.14.04.52
     - header: false
       public: true
-      ref: boost-serialization/1.92.0-a.m+26.11.24.17.10
+      ref: boost-serialization/1.92.0-a.m+26.12.17.15.38
     - header: true
       public: true
       ref: boost-throw_exception/1.92.0-a.m+26.01.24.21.38

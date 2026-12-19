@@ -1158,6 +1158,54 @@ sources:
       kind: header-library
       name: boost_multi_index
     url: https://github.com/boostorg/multi_index.git
+  1.92.0-a.d+26.12.19.10.37:
+    commit: 94698b790dfe89158afb7af9ad5d01841e5bc9b8
+    cxxstd: '11'
+    dependencies:
+    - header: true
+      public: true
+      ref: boost-assert/1.92.0-a.d+26.11.01.12.36
+    - header: true
+      public: true
+      ref: boost-bind/1.92.0-a.d+26.01.03.18.00
+    - header: true
+      public: true
+      ref: boost-config/1.92.0-a.d+26.12.13.21.02
+    - header: true
+      public: true
+      ref: boost-container_hash/1.92.0-a.d+26.11.23.09.56
+    - header: true
+      public: true
+      ref: boost-core/1.92.0-a.d+26.12.07.18.27
+    - header: true
+      public: true
+      ref: boost-integer/1.92.0-a.d+26.11.06.16.16
+    - header: true
+      public: true
+      ref: boost-mp11/1.92.0-a.d+26.12.14.04.52
+    - header: true
+      public: true
+      ref: boost-preprocessor/1.92.0-a.d+25.06.09.02.52
+    - header: true
+      public: true
+      ref: boost-smart_ptr/1.92.0-a.d+26.12.12.16.46
+    - header: true
+      public: true
+      ref: boost-throw_exception/1.92.0-a.d+26.01.24.21.38
+    - header: true
+      public: true
+      ref: boost-tuple/1.92.0-a.d+26.02.19.13.44
+    - header: true
+      public: true
+      ref: boost-type_traits/1.92.0-a.d+26.01.23.18.36
+    - header: true
+      public: true
+      ref: boost-utility/1.92.0-a.d+26.10.15.23.22
+    targets:
+    - dependencies: []
+      kind: header-library
+      name: boost_multi_index
+    url: https://github.com/boostorg/multi_index.git
   1.92.0-a.m+26.01.24.09.44:
     commit: 7c69f1af944fc6493d50cd53133d14813d24fc11
     cxxstd: '11'
